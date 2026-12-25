@@ -62,30 +62,81 @@
 
   <div class="lead">
     <p><strong>This app collects nothing.</strong> No personal data, no usage data, no
-    identifiers. There is no analytics, no advertising, no tracking, and no third-party code
-    that could do any of those things. The app makes no network connections at all.</p>
+    identifiers. There is no analytics, no advertising, no tracking, no crash reporting, and no
+    third-party code. Þunresdæg makes no network connections at all — not the iPhone / iPad app,
+    not its Audio Unit plug-in, and not the Mac app or plug-ins.</p>
   </div>
 
-  <h2>Camera</h2>
-  <p>Þunresdæg can let the camera play it. While camera mode is on, each frame is reduced
-  immediately to a coarse grid of light and movement, and that grid moves the pointers on the
-  eight pads. The frame itself is discarded as soon as it has been measured.</p>
-  <p>No image or video is stored, saved to your photo library, or sent anywhere. The camera
-  runs only while camera mode is on, and stops when you switch it off.</p>
+  <p>This page covers every form of Þunresdæg: the iPhone / iPad app, the Audio Unit (AUv3)
+  plug-in that comes with it, and the Mac app and plug-ins (AUv3, VST3).</p>
 
-  <h2>Microphone</h2>
-  <p>You can play your own sound through the board. The microphone signal passes straight
-  through the effects and out to the speaker. It is not recorded, not written to disk, and not
-  sent anywhere. There is no speech recognition and no analysis of what was heard.</p>
+  <h2>Camera</h2>
+  <p>Þunresdæg can let the camera play it. The camera is used only while camera mode (CAM) is
+  on, and stops when you switch it off. Each frame is reduced at once to a coarse grid of light
+  and movement, and that grid moves the pointers on the eight pads. The frame itself is
+  discarded as soon as it has been measured. There is no face or person recognition.</p>
+  <p>No image or video is stored by Þunresdæg, saved to your photo library, or sent anywhere.</p>
+  <ul>
+    <li><strong>iPhone / iPad app:</strong> the app opens the camera itself.</li>
+    <li><strong>iPhone / iPad plug-in:</strong> an Audio Unit cannot open the camera on its own.
+    Only when it runs inside Aula (k.odk's own host app) and the camera is on, Aula lends it its
+    camera: Aula writes a very small picture (64 &times; 48 pixels, about 30 times a second)
+    into the folder that k.odk apps share on your device, and the plug-in reads only its
+    brightness. Each picture replaces the one before; the most recent one stays in that folder
+    until it is replaced. In other host apps the plug-in has no camera.</li>
+    <li><strong>Mac:</strong> the app and the plug-ins open the Mac's camera themselves, while
+    CAM is on.</li>
+  </ul>
+
+  <h2>Microphone and audio input</h2>
+  <ul>
+    <li><strong>iPhone / iPad app:</strong> while MIC is on, the microphone (or the audio
+    input you have connected) is played through the board and out. It is held in memory only as
+    long as the effects need it to make their sound. It is not recorded to a file, not saved, and
+    not sent anywhere.</li>
+    <li><strong>Plug-ins (iPhone, iPad and Mac):</strong> they use only the audio your host app
+    sends them. They do not open the microphone themselves.</li>
+    <li><strong>Mac app:</strong> while LIVE is chosen as the source, it reads the Mac's default
+    audio input (System Settings &rarr; Sound) and plays it through the board. It is not
+    recorded to a file. When LIVE is off, the input is closed.</li>
+  </ul>
+  <p>There is no speech recognition and no analysis of what was said or heard.</p>
+
+  <h2>Sound files (Mac)</h2>
+  <p>On the Mac, AUDIO PROCESS can open a sound file that you choose in the Mac's open panel.
+  Only that file is read, and only to take its sound (made mono, up to two minutes). The
+  original file is not changed. The sound is kept with the plug-in's state, which your host
+  saves inside your project. The iPhone / iPad version does not open sound files.</p>
+
+  <h2>MIDI</h2>
+  <p>Inside a host, the plug-in takes in MIDI notes and control changes from the host, and
+  can send control changes (LINK) back out to the host on the MIDI channel you set. These
+  messages stay between the plug-in and your host on your device.</p>
 
   <h2>What is stored on your device</h2>
   <ul>
-    <li>Your presets — cables, matrix, every knob and switch, the pads, the oscillators,
-    the exit EQ and the camera settings.</li>
-    <li>Your settings.</li>
+    <li>Your presets — cables, matrix, every knob and switch, the pads, the oscillators, the
+    exit EQ and the camera settings.</li>
+    <li>Your settings, such as the MIDI channel.</li>
+    <li>In a host: the plug-in's settings, saved by the host as part of your project.</li>
+    <li>Mac app only: a short technical log (Library/Logs/Thunresdaeg.log inside the app's own
+    container) of which audio devices were opened and any error codes, so a sound problem can
+    be traced. It stays on your Mac and is never sent; you can delete it at any time.</li>
   </ul>
-  <p>All of it lives inside the app's own storage on your device. None of it leaves the
-  device, and all of it is removed when you delete the app.</p>
+  <p>On iPhone and iPad, the presets are kept in the storage that k.odk apps share on your
+  device, so that the app, its plug-in and Aula see the same presets. On the Mac they are kept
+  in the shared k.odk folder in your user Library (Group Containers). None of it leaves your
+  device. Deleting the app removes the app's own storage; the storage that k.odk apps share is
+  removed by iOS when the last k.odk app that uses it is deleted. On the Mac, the files stay
+  until you delete them.</p>
+
+  <h2>Purchases</h2>
+  <p>The app contains no in-app purchases and no licence check that connects anywhere.</p>
+
+  <h2>Apple's crash reports</h2>
+  <p>If you have chosen in your device's settings to share analytics with app developers,
+  Apple may pass on anonymous crash reports. That is Apple's system, switched on or off by you;
+  the app itself sends nothing.</p>
 
   <h2>Children</h2>
   <p>This is a musical instrument, safe for any age. Since nothing is collected from anyone,
@@ -105,42 +156,97 @@
 
     <div class="lead">
       <p><strong>このアプリは、何も集めません。</strong>個人情報も、利用状況も、識別子も
-      取得しません。解析も広告も追跡もなく、それらを行う外部のコードも入っていません。
-      ネットワークへの通信も一切行いません。</p>
+      取得しません。解析も広告も追跡もクラッシュの収集もなく、外部のコードも入っていません。
+      iPhone・iPad のアプリも、その Audio Unit プラグインも、Mac のアプリとプラグインも、
+      ネットワークへの通信を一切行いません。</p>
     </div>
 
-    <h2>カメラ</h2>
-    <p>カメラに演奏させることができます。カメラモードが入っているあいだ、映像はその場で
-    明暗と動きの粗い格子に変換され、その格子が八枚の板のポインターを動かします。
-    映像そのものは、測り終えた時点で捨てられます。</p>
-    <p>画像や動画を保存することも、写真ライブラリへ書き出すことも、どこかへ送ることもありません。</p>
+    <p>このページは、iPhone・iPad のアプリ、それに付いてくる Audio Unit（AUv3）プラグイン、
+    Mac のアプリとプラグイン（AUv3・VST3）のすべてについてのものです。</p>
 
-    <h2>マイク</h2>
-    <p>自分の音を盤に通すことができます。マイクの信号はそのまま効果を通って
-    出口へ抜けます。録音も保存もせず、どこかへ送ることもありません。音声認識も使いません。</p>
+    <h2>カメラ</h2>
+    <p>カメラに演奏させることができます。カメラを使うのはカメラモード（CAM）が入っている
+    あいだだけで、切ると止まります。映像はその場で明暗と動きの粗い格子に変換され、
+    その格子が八枚のパッドのポインターを動かします。映像そのものは、測り終えた時点で
+    捨てられます。顔や人物の認識はしません。</p>
+    <p>Þunresdæg が画像や動画を保存することも、写真ライブラリへ書き出すことも、
+    どこかへ送ることもありません。</p>
+    <ul>
+      <li><strong>iPhone・iPad のアプリ：</strong>アプリ自身がカメラを開きます。</li>
+      <li><strong>iPhone・iPad のプラグイン：</strong>Audio Unit は自分でカメラを開けません。
+      k.odk のホストアプリ Aula の中で、カメラが入っているときだけ、Aula がカメラを貸します。
+      Aula がごく小さな画像（64 &times; 48 ピクセル、1秒に約30回）を、端末内で k.odk の
+      アプリが共有する場所に書き、プラグインはその明るさだけを読みます。画像は毎回前のものを
+      置き換え、最後の1枚は次に置き換わるまでその場所に残ります。ほかのホストアプリでは、
+      プラグインはカメラを使えません。</li>
+      <li><strong>Mac：</strong>アプリとプラグインが、CAM が入っているあいだ Mac のカメラを
+      自分で開きます。</li>
+    </ul>
+
+    <h2>マイクと音の入力</h2>
+    <ul>
+      <li><strong>iPhone・iPad のアプリ：</strong>MIC が入っているあいだ、マイク（または
+      つないだ音の入力）を盤に通して出口へ出します。効果が音を作るのに必要なあいだだけ
+      メモリに置かれ、ファイルへの録音も保存もせず、どこへも送りません。</li>
+      <li><strong>プラグイン（iPhone・iPad・Mac）：</strong>ホストアプリから送られた音だけを
+      使います。自分でマイクを開くことはありません。</li>
+      <li><strong>Mac のアプリ：</strong>音源に LIVE を選んでいるあいだ、Mac の標準の入力
+      （システム設定 &rarr; サウンド）を読み、盤に通します。ファイルには録りません。
+      LIVE を外すと入力を閉じます。</li>
+    </ul>
+    <p>音声認識は使わず、何が話されたか・何が聞こえたかを調べることもありません。</p>
+
+    <h2>音声ファイル（Mac）</h2>
+    <p>Mac では、AUDIO PROCESS で、Mac の「開く」パネルから選んだ音声ファイルを読み込めます。
+    読むのは選んだファイルだけで、その音（モノラルにして最長2分）を取るためだけです。
+    元のファイルは変わりません。音はプラグインの状態と一緒に、ホストがプロジェクトの中に
+    保存します。iPhone・iPad 版は音声ファイルを開きません。</p>
+
+    <h2>MIDI</h2>
+    <p>ホストの中では、プラグインはホストから MIDI のノートとコントロールチェンジを受け取り、
+    設定した MIDI チャンネルで LINK の値をコントロールチェンジとしてホストへ送り返せます。
+    これらは端末の中で、プラグインとホストのあいだだけでやり取りされます。</p>
 
     <h2>端末に保存されるもの</h2>
     <ul>
-      <li>プリセット — 線、行列、すべてのつまみと切り替え、八枚の板、振動子、
-      出口の EQ、カメラの設定。</li>
-      <li>設定。</li>
+      <li>プリセット — 線、行列、すべてのつまみと切り替え、パッド、振動子、出口の EQ、
+      カメラの設定。</li>
+      <li>MIDI チャンネルなどの設定。</li>
+      <li>ホストの中では、プラグインの設定。ホストがプロジェクトの一部として保存します。</li>
+      <li>Mac のアプリだけ：音の不具合を調べるための短い記録（アプリ専用の場所の
+      Library/Logs/Thunresdaeg.log）。開いたオーディオ機器の名前とエラーの番号が書かれます。
+      Mac の中に残るだけで送られることはなく、いつ消してもかまいません。</li>
     </ul>
-    <p>いずれも端末内のアプリ専用の場所にあります。端末の外へ出ることはなく、アプリを
-    削除すればすべて消えます。</p>
+    <p>iPhone・iPad では、プリセットは端末内で k.odk のアプリが共有する場所に置かれ、
+    アプリ、プラグイン、Aula が同じプリセットを見られます。Mac では、ユーザーの Library 内の
+    k.odk 共有フォルダ（Group Containers）に置かれます。どれも端末の外へは出ません。
+    アプリを削除すると、アプリ専用の場所は消えます。k.odk のアプリが共有する場所は、
+    それを使う最後の k.odk アプリを削除したときに iOS が消します。Mac では、ご自身で消すまで
+    ファイルが残ります。</p>
+
+    <h2>購入</h2>
+    <p>アプリ内課金はなく、どこかへ問い合わせるライセンス確認もありません。</p>
+
+    <h2>Apple のクラッシュレポート</h2>
+    <p>端末の設定で「App デベロッパと共有」を入れている場合、Apple が匿名のクラッシュレポートを
+    開発者に渡すことがあります。これはご自身で入り切りする Apple の仕組みで、
+    アプリ自身は何も送りません。</p>
 
     <h2>お子様の利用について</h2>
     <p>楽器のアプリで、年齢を問わず安全にお使いいただけます。誰からも何も集めていないので、
     お子様からも何も集めません。</p>
 
     <h2>変更について</h2>
-    <p>この方針を変更する場合は、新しい日付とともにこのページに掲載します。</p>
+    <p>この方針を変更する場合は、新しい日付とともにこのページに掲載します。将来の
+    バージョンで何かを取得することになった場合も、まずここに記載します。</p>
 
     <h2>お問い合わせ</h2>
-    <p><a href="mailto:kodk.dev@gmail.com">kodk.dev@gmail.com</a> まで。</p>
+    <p>この方針、またはアプリについてのご質問は
+    <a href="mailto:kodk.dev@gmail.com">kodk.dev@gmail.com</a> まで。</p>
   </div>
 
   <footer>
-    Last updated 19 September 2026 &nbsp;&middot;&nbsp; 最終更新 2026年9月19日
+    Last updated 25 December 2026 &nbsp;&middot;&nbsp; 最終更新 2026年12月25日
   </footer>
 
 </main>

@@ -61,29 +61,56 @@
   <p class="sub">Shoal Organ &nbsp;&middot;&nbsp; Four synths playing each other &nbsp;&middot;&nbsp; k.odk</p>
 
   <div class="lead">
-    <p><strong>This app collects nothing.</strong> No personal data, no usage data, no
+    <p><strong>k.odk collects nothing from Shoal.</strong> No personal data, no usage data, no
     identifiers. There is no analytics, no advertising, no tracking, and no third-party code
-    that could do any of those things. The app makes no network connections at all.</p>
+    that could do any of those things. Shoal makes no internet or network connections. The
+    only thing it ever sends off the device is sound, over Bluetooth, to a Cafe you pick (see
+    Bluetooth).</p>
   </div>
 
   <h2>Microphone</h2>
-  <p>The four synths listen to the room: how loud it is, how bright, when a sound starts. The
-  microphone is read only while the app is running, and only for those few numbers. Nothing is
-  recorded, stored or sent anywhere.</p>
+  <p>On the iPhone and iPad, Shoal does not use the microphone and never asks for it.</p>
+  <p>On the Mac, if you choose an input under AUDIO &rarr; IN in SETTINGS, the four synths
+  listen to it: only how loud it is, how bright, and when a sound starts. Nothing is recorded,
+  stored or sent anywhere. With no input chosen, nothing is listened to.</p>
 
   <h2>Camera</h2>
-  <p>If you choose CAM for the antennae, the camera is used as two light sensors: how dark its
-  upper and lower halves are, which tells how near your hand is. No picture is taken, stored or
-  sent anywhere. With TILT, BALL or OFF the camera is not opened.</p>
+  <p>The camera is used only while CAM or HAND is on.</p>
+  <ul>
+    <li>CAM: the camera (the back one; pressed again, the other) is used as two light sensors
+    &mdash; how dark two halves of the picture are, which tells how near your hand is.</li>
+    <li>HAND: the front camera, and Apple's hand detection on your device, find your fingers and
+    play the keys with them. With HAND's camera view on (a double tap), a very coarse picture
+    (32 &times; 24 shades of grey) is shown behind the hands. Shoal writes the fingers' positions
+    (numbers only) to a folder that only k.odk's apps on this device can read, so that Aula can
+    use them; inside Aula, Shoal can take Aula's camera picture in the same way.</li>
+  </ul>
+  <p>No photo or video is taken, saved or sent anywhere. With TILT, BALL or OFF, and HAND off,
+  the camera is not opened.</p>
+
+  <h2>Motion</h2>
+  <p>On the iPhone and iPad, TILT reads the device's motion sensors for the antennae. Nothing
+  about it is stored or sent.</p>
+
+  <h2>Bluetooth</h2>
+  <p>Only when you turn CAFE on (iPhone and iPad), Shoal looks for Ciat-Lonbarde Cafes nearby
+  and sends its sound (at a low sample rate) and its pulses to the one or two you pick. Nothing
+  else is sent, and nothing is received but the Cafe's own timing reports. CAFE is off each
+  time the app starts.</p>
 
   <h2>What is stored on your device</h2>
   <ul>
     <li>What each of the four is playing, and the line it came from.</li>
     <li>The wires, the mode, the antennae and the other settings.</li>
-    <li>The eight presets you keep.</li>
+    <li>The presets you keep (1 &hellip; 10 on the screen, and more in banks). They are kept
+    in a place shared with Shoal's plug-in on the same device, so both see the same presets.</li>
+    <li>Recordings you make with RECORD: WAV files in Shoal's Recordings folder (in the Files
+    app). On the Mac: Music &rarr; Shoal &rarr; Recordings, and your own patches in
+    Music &rarr; Shoal &rarr; Patches.</li>
   </ul>
-  <p>All of it lives inside the app's own storage on your device. None of it leaves the
-  device, and all of it is removed when you delete the app.</p>
+  <p>Used as an Audio Unit plug-in, its settings are saved by your host, inside your project.
+  None of it leaves the device unless you share it yourself. Deleting the app removes what is
+  inside its own storage; files in your Music folder on the Mac stay until you delete them.</p>
 
   <h2>Children</h2>
   <p>This is a musical instrument, safe for any age. Since nothing is collected from anyone,
@@ -102,28 +129,53 @@
     <p class="sub">Shoal Organ &nbsp;&middot;&nbsp; 互いに演奏しあう四台のシンセ &nbsp;&middot;&nbsp; k.odk</p>
 
     <div class="lead">
-      <p><strong>このアプリは、何も集めません。</strong>個人情報も、利用状況も、識別子も
+      <p><strong>k.odk は Shoal から何も集めません。</strong>個人情報も、利用状況も、識別子も
       取得しません。解析も広告も追跡もなく、それらを行う外部のコードも入っていません。
-      ネットワークへの通信も一切行いません。</p>
+      インターネットやネットワークへの通信も行いません。端末の外へ送るのは、選んだ Cafe へ
+      Bluetooth で送る音だけです（Bluetooth を参照）。</p>
     </div>
 
     <h2>マイク</h2>
-    <p>四台のシンセは部屋の音を聴きます。聴くのは、音の大きさ・明るさ・音の立ち上がりだけです。
-    アプリが動いているあいだだけ、その数値のために読み取ります。録音も保存も送信もしません。</p>
+    <p>iPhone と iPad では、Shoal はマイクを使わず、許可を求めることもありません。</p>
+    <p>Mac では、SETTINGS の AUDIO &rarr; IN で入力を選んだときだけ、四台のシンセがその音を聴きます。
+    聴くのは、音の大きさ・明るさ・音の立ち上がりだけです。録音も保存も送信もしません。
+    入力を選んでいなければ、何も聴きません。</p>
 
     <h2>カメラ</h2>
-    <p>アンテナに CAM を選んだときだけ、カメラを二つの光センサーとして使います。上半分と下半分の
-    暗さから、手がどれだけ近いかを読みます。写真は撮らず、保存も送信もしません。
-    TILT・BALL・OFF のときはカメラを開きません。</p>
+    <p>カメラを使うのは、CAM か HAND がオンのあいだだけです。</p>
+    <ul>
+      <li>CAM：カメラ（背面。もう一度押すと反対側）を二つの光センサーとして使い、画像の二つの半分の
+      暗さから、手がどれだけ近いかを読みます。</li>
+      <li>HAND：前面カメラと、端末の中で動く Apple の手の検出で指を見つけ、その指で鍵盤を弾きます。
+      HAND のカメラ表示をオン（ダブルタップ）にすると、ごく粗い画像（32 &times; 24 の灰色）を手の後ろに
+      映します。指の位置（数値だけ）を、この端末の k.odk のアプリだけが読める共有フォルダに書き、
+      Aula が使えるようにします。Aula の中では、同じ形で Aula のカメラの画像を使えます。</li>
+    </ul>
+    <p>写真も動画も撮らず、保存も送信もしません。TILT・BALL・OFF で HAND もオフのときは、
+    カメラを開きません。</p>
+
+    <h2>モーション</h2>
+    <p>iPhone と iPad では、TILT のときにアンテナのため端末のモーションセンサーを読みます。
+    保存も送信もしません。</p>
+
+    <h2>Bluetooth</h2>
+    <p>CAFE をオンにしたときだけ（iPhone と iPad）、近くの Ciat-Lonbarde Cafe を探し、選んだ一台か
+    二台へ、Shoal の音（低いサンプルレートで）とパルスを送ります。ほかには何も送らず、受け取るのは
+    Cafe からのタイミングの知らせだけです。CAFE はアプリを起動するたびにオフから始まります。</p>
 
     <h2>端末に保存されるもの</h2>
     <ul>
       <li>四台それぞれが鳴らしているものと、その来歴。</li>
       <li>結線、モード、アンテナなどの設定。</li>
-      <li>保存した八つのプリセット。</li>
+      <li>保存したプリセット（画面の 1 &hellip; 10 と、バンクの先）。同じ端末の Shoal のプラグインと
+      共有する場所に置かれ、どちらからも同じプリセットが見えます。</li>
+      <li>RECORD で録音したもの：Shoal の Recordings フォルダ（「ファイル」アプリで見られます）に
+      WAV で入ります。Mac では「ミュージック」&rarr; Shoal &rarr; Recordings、ご自身のパッチは
+      「ミュージック」&rarr; Shoal &rarr; Patches です。</li>
     </ul>
-    <p>いずれも端末内のアプリ専用の場所にあります。端末の外へ出ることはなく、アプリを
-    削除すればすべて消えます。</p>
+    <p>Audio Unit のプラグインとして使うときは、設定はホストのプロジェクトの中に保存されます。
+    ご自身で共有しない限り、端末の外へ出ることはありません。アプリを削除すると、アプリの領域の
+    ものは消えます。Mac の「ミュージック」フォルダのファイルは、ご自身で消すまで残ります。</p>
 
     <h2>お子様の利用について</h2>
     <p>楽器のアプリで、年齢を問わず安全にお使いいただけます。誰からも何も集めていないので、
@@ -137,7 +189,7 @@
   </div>
 
   <footer>
-    Last updated 14 October 2026 &nbsp;&middot;&nbsp; 最終更新 2026年10月14日
+    Last updated 25 December 2026 &nbsp;&middot;&nbsp; 最終更新 2026年12月25日
   </footer>
 
 </main>

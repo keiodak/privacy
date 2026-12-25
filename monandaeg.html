@@ -58,38 +58,64 @@
   <a class="back" href="./">&larr; All apps / アプリ一覧</a>
 
   <h1>Privacy Policy</h1>
-  <p class="sub">Mōnandæg &nbsp;&middot;&nbsp; Field recorder / looper &nbsp;&middot;&nbsp; k.odk</p>
+  <p class="sub">Mōnandæg &nbsp;&middot;&nbsp; Eight-file instrument &nbsp;&middot;&nbsp; k.odk</p>
 
   <div class="lead">
     <p><strong>This app collects nothing.</strong> No personal data, no usage data, no
-    identifiers. There is no analytics, no advertising, no tracking, and no third-party code
-    that could do any of those things. The app makes no network connections at all.</p>
+    identifiers reach k.odk or anyone else. There is no analytics, no advertising, no tracking,
+    no crash reporting, no purchases inside the app, and no third-party code that could do any of
+    those things. The app does not connect to the internet.</p>
   </div>
 
+  <h2>Sound files you load</h2>
+  <p>Mōnandæg plays eight sound files, A to H. When you open a file from the Files app (or another
+  place the Files app can reach), a copy is read into the app and used as material; the original is
+  left where it is and is never changed. BREAK and the other rooms change only the app's own copy.</p>
+
   <h2>Microphone</h2>
-  <p>Mōnandæg is a recorder, so the microphone is what it is for. RECORD captures a take,
-  and that take becomes the loop the instrument plays.</p>
-  <p>Recordings stay in the app's own folder on your device. They are not uploaded, not
-  shared, not sent to any server, and not written to your music library. There is no speech
-  recognition and no analysis of what was said or heard.</p>
+  <p>The microphone is used only when you press REC. While it records, the sound goes into a
+  temporary file inside the app; when you stop, it is put into the chosen
+  file place, A to H, and kept there like a loaded file. iOS asks for microphone permission the
+  first time you press REC. Nothing is recorded at any other time, nothing is uploaded or sent
+  anywhere, and there is no speech recognition.</p>
 
-  <h2>The shelf, and the Files app</h2>
-  <p>The app's folder is visible in the Files app under On My iPhone, so you can copy takes in
-  and out yourself. That is your own file handling: the app never moves anything out of the
-  folder on its own, and nothing is uploaded anywhere.</p>
+  <h2>Spoken text (VOICE)</h2>
+  <p>You can type a line and have the device read it, and the result becomes material. The speaking
+  is done by the voices installed on your device, on the device. The text you write is used only to
+  make that sound and is not sent anywhere.</p>
 
-  <h2>Spoken text</h2>
-  <p>You can type a line and have the device read it, and the result becomes material. The
-  speaking is done by the voices installed on your device. The text you write is used to make
-  that sound and is not sent anywhere.</p>
+  <h2>Recording what you hear (WAV)</h2>
+  <p>In the PRESET room you can record what the app plays into a 24-bit WAV file. It is saved in the
+  app's Recordings folder, which you can see in the Files app (On My iPhone / iPad › Mōnandæg). It
+  stays there until you move, share or delete it yourself.</p>
 
   <h2>What is stored on your device</h2>
   <ul>
-    <li>Your takes and the material currently loaded in the two decks.</li>
-    <li>Your settings and panel state.</li>
+    <li>The material in A to H — files you loaded and your REC takes — in the app's own folder,
+    which is also visible in the Files app.</li>
+    <li>Your WAV recordings, in the Recordings folder.</li>
+    <li>Your presets (twelve), with the settings and, when chosen, the material they hold.</li>
+    <li>Your settings and the state of the rooms.</li>
   </ul>
-  <p>All of it lives inside the app's own folder on your device. None of it leaves the device,
-  and all of it is removed when you delete the app.</p>
+  <p>Presets are kept in a folder on your device shared only with k.odk's own apps (the Mōnandæg
+  Audio Unit and Aula), so a preset saved in one appears in the other. If an earlier version had
+  left sound files in that shared folder, an update moves them once into the app's own folder (k.odk
+  Sounds) so you can keep or delete them. None of this leaves the device unless you take it out
+  yourself, and it is removed when you delete the app (the shared presets, when the k.odk apps that
+  share them are deleted).</p>
+
+  <h2>Inside a host app (Audio Unit)</h2>
+  <p>As an Audio Unit, Mōnandæg does not use the microphone: REC records the audio the host app
+  sends it, and the effect version works on that audio as it arrives. Files are chosen from the
+  k.odk shared folder, or through Aula's own file picker when Aula is the host.</p>
+
+  <h2>The Mac version</h2>
+  <p>The Mac version (app and plug-ins) works the same way. The standalone app uses the audio input
+  you choose in I/O only for LIVE and REC; macOS asks for permission first. Files are opened from a
+  window or dropped on the page and are read, never changed. Spoken lines use the Mac's voices.
+  WAV recordings go to your Music folder (Music › Monandaeg). Presets are kept in your user Library
+  (Application Support / Monandaeg) and in a folder shared with k.odk's own apps. It does not
+  connect to the internet.</p>
 
   <h2>Children</h2>
   <p>This is a musical instrument, safe for any age. Since nothing is collected from anyone,
@@ -105,35 +131,61 @@
 
   <div class="ja">
     <h1>プライバシーポリシー</h1>
-    <p class="sub">Mōnandæg &nbsp;&middot;&nbsp; 野外録り機とルーパー &nbsp;&middot;&nbsp; k.odk</p>
+    <p class="sub">Mōnandæg &nbsp;&middot;&nbsp; 八つのファイルの楽器 &nbsp;&middot;&nbsp; k.odk</p>
 
     <div class="lead">
-      <p><strong>このアプリは、何も集めません。</strong>個人情報も、利用状況も、識別子も
-      取得しません。解析も広告も追跡もなく、それらを行う外部のコードも入っていません。
-      ネットワークへの通信も一切行いません。</p>
+      <p><strong>このアプリは、何も集めません。</strong>個人情報も、利用状況も、識別子も、
+      k.odk にも他の誰にも届きません。解析も広告も追跡もクラッシュの報告もアプリ内の購入もなく、
+      それらを行う外部のコードも入っていません。インターネットにはつなぎません。</p>
     </div>
 
+    <h2>読み込む音声ファイル</h2>
+    <p>Mōnandæg は A〜H の八つの音声ファイルを鳴らします。「ファイル」アプリ（とそこから
+    届く場所）からファイルを開くと、その写しがアプリに読み込まれて素材になります。元のファイルは
+    そのままで、書き換えることはありません。BREAK などの部屋が変えるのは、アプリの中の写しだけです。</p>
+
     <h2>マイク</h2>
-    <p>Mōnandæg は録るための楽器です。RECORD で取った音が、そのまま回る輪になります。</p>
-    <p>録った音は端末内のアプリ専用の場所に残ります。アップロードも共有もしませんし、
-    ミュージックライブラリへ書き出すこともありません。音声認識も使いません。</p>
+    <p>マイクを使うのは REC を押したときだけです。録っているあいだ音はアプリ内の一時ファイルに入り、
+    止めると選んだ A〜H の席に入って、読み込んだファイルと同じように残ります。
+    初めて REC を押したときに iOS がマイクの許可を尋ねます。それ以外のときは録らず、アップロードも
+    送信もせず、音声認識も使いません。</p>
 
-    <h2>棚と、ファイルアプリ</h2>
-    <p>アプリの棚はファイルアプリの「この iPhone 内」から見えるので、録った音をご自身で
-    出し入れできます。アプリの側から勝手に棚の外へ出すことはなく、どこかへ送ることも
-    ありません。</p>
+    <h2>読ませる言葉（VOICE）</h2>
+    <p>書いた一行を端末の声に読ませ、そのまま素材にできます。読むのは端末に入っている声で、
+    端末の中で行います。書いた言葉はその音を作るためだけに使い、どこかへ送ることはありません。</p>
 
-    <h2>読ませる言葉</h2>
-    <p>書いた一行を端末の声に読ませ、そのまま素材にできます。読むのは端末に入っている
-    声です。書いた言葉はその音を作るためだけに使い、どこかへ送ることはありません。</p>
+    <h2>聞こえている音の録音（WAV）</h2>
+    <p>PRESET の部屋で、アプリが鳴らしている音を 24bit の WAV に録れます。アプリの Recordings
+    フォルダに保存され、「ファイル」アプリ（この iPhone / iPad 内 › Mōnandæg）から見えます。
+    ご自身で移す・共有する・消すまで、そこに残ります。</p>
 
     <h2>端末に保存されるもの</h2>
     <ul>
-      <li>録った音と、二つの台に入っている素材。</li>
+      <li>A〜H の素材 — 読み込んだファイルと REC で録った音。アプリ専用のフォルダにあり、
+      「ファイル」アプリからも見えます。</li>
+      <li>WAV の録音（Recordings フォルダ）。</li>
+      <li>プリセット（十二）— 設定と、選んだときはその素材。</li>
       <li>設定と各部屋の状態。</li>
     </ul>
-    <p>いずれも端末内のアプリ専用の場所にあります。端末の外へ出ることはなく、アプリを
-    削除すればすべて消えます。</p>
+    <p>プリセットは、端末の中の、k.odk のアプリ（Mōnandæg の Audio Unit と Aula）だけと共有する
+    フォルダに置きます。そのため片方で保存したプリセットがもう片方にも出ます。以前のバージョンが
+    その共有フォルダに音声ファイルを残していた場合は、アップデートの際に一度だけアプリ専用の
+    フォルダ（k.odk Sounds）へ移し、残すか消すかを選べるようにします。いずれもご自身で持ち出さない
+    限り端末の外へは出ず、アプリを削除すれば消えます（共有のプリセットは、それを共有する k.odk の
+    アプリを削除したときに消えます）。</p>
+
+    <h2>ホストアプリの中で（Audio Unit）</h2>
+    <p>Audio Unit として使うときはマイクを使いません。REC はホストアプリから届く音を録り、
+    エフェクト版は届いた音をそのまま加工します。ファイルは k.odk の共有フォルダから選ぶか、
+    ホストが Aula のときは Aula のファイル選択から選びます。</p>
+
+    <h2>Mac 版</h2>
+    <p>Mac 版（アプリとプラグイン）も同じ働きです。単体のアプリは、I/O で選んだオーディオ入力を
+    LIVE と REC のときだけ使います（先に macOS が許可を尋ねます）。ファイルはウインドウから開くか
+    画面へドロップし、読むだけで書き換えません。読ませる言葉には Mac の声を使います。WAV の録音は
+    「ミュージック」フォルダ（ミュージック › Monandaeg）に入ります。プリセットはユーザーの
+    ライブラリ（Application Support / Monandaeg）と、k.odk のアプリと共有するフォルダに置きます。
+    インターネットにはつなぎません。</p>
 
     <h2>お子様の利用について</h2>
     <p>楽器のアプリで、年齢を問わず安全にお使いいただけます。誰からも何も集めていないので、
@@ -147,7 +199,7 @@
   </div>
 
   <footer>
-    Last updated 20 September 2026 &nbsp;&middot;&nbsp; 最終更新 2026年9月20日
+    Last updated 25 December 2026 &nbsp;&middot;&nbsp; 最終更新 2026年12月25日
   </footer>
 
 </main>

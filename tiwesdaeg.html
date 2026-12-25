@@ -62,27 +62,42 @@
 
   <div class="lead">
     <p><strong>This app collects nothing.</strong> No personal data, no usage data, no
-    identifiers. There is no analytics, no advertising, no tracking, and no third-party code
-    that could do any of those things. The app makes no network connections at all.</p>
+    identifiers reach k.odk or anyone else. There is no analytics, no advertising, no tracking,
+    no crash reporting, no purchases inside the app, and no third-party code that could do any of
+    those things. The app does not connect to the internet.</p>
   </div>
 
   <h2>Microphone</h2>
-  <p>Tīwesdæg turns sound into an oscillator, so recording is what the microphone is for.
-  What you record becomes the waveform the two oscillators read.</p>
-  <p>Recordings stay in the app's own storage on your device. They are not uploaded, not
-  shared, not sent to any server, and not written to your music or files library. There is no
-  speech recognition and no analysis of what was said or heard.</p>
+  <p>Tīwesdæg turns sound into an oscillator. The microphone is used only while you record into a
+  deck (up to 12 seconds a take); what you record becomes the waveform the two oscillators read.
+  iOS asks for microphone permission the first time you record. As an Audio Unit inside a host
+  app, Tīwesdæg does not use the microphone: recording takes its own sound instead.</p>
+  <p>Recordings stay in the app's own storage on your device. They are not uploaded, not shared, and
+  not sent anywhere. There is no speech recognition and no analysis of what was said or heard.</p>
 
-  <h2>Camera</h2>
-  <p>The camera is optional and takes a single still photograph. The picture becomes the
-  background of the app and is read across as a row of control voltages.</p>
-  <p>The photograph is held in the app only. It is never saved to your photo library, never
-  uploaded, and never sent anywhere. No face detection, no image recognition, no video.</p>
+  <h2>Camera: HAND</h2>
+  <p>HAND uses the front camera to read your hands. It runs only while HAND is on. Each frame is
+  looked at on the device with Apple's own hand-pose recognition, which finds the joints of up to
+  two hands; from these the app works out how far each finger is bent and where each hand is, and
+  those values move the knobs. The app draws the points it found; the frames themselves are not
+  kept, saved to your photo library, recorded as video, or sent anywhere, and no faces or people
+  are identified.</p>
+  <p>As an Audio Unit inside k.odk's host app Aula, Tīwesdæg cannot open the camera itself; Aula opens
+  it and passes small pictures (320 × 240 pixels) through a folder on your device that only k.odk's
+  own apps can read, and the finger values are written back there for Aula to show. Nothing in that
+  folder is kept or leaves the device.</p>
+
+  <h2>Camera: the photograph</h2>
+  <p>The camera button takes a single still photograph with the back camera. The picture becomes
+  the background of the app and is read across as a row of control voltages.</p>
+  <p>The photograph is held in the app's memory only, and is gone when the app closes. It is never
+  saved to your device or your photo library, never put in a preset, and never sent anywhere.</p>
 
   <h2>Audio files you load</h2>
-  <p>You can load a sound file into a deck instead of recording one. The file is read into the
-  app and used as material. The original is left where it is, and nothing about it is reported
-  anywhere.</p>
+  <p>You can load a sound file into a deck instead of recording one. The file is read into the app
+  and used as material; the original is left where it is and is not changed. A preset remembers
+  where the file is so it can be read again; if the file was only a temporary copy, the app keeps
+  its own copy of it for the preset.</p>
 
   <h2>Audio interfaces</h2>
   <p>If you connect an audio interface, the app lets you choose its input and output. Nothing
@@ -91,12 +106,21 @@
   <h2>What is stored on your device</h2>
   <ul>
     <li>Your recordings and the material currently loaded in the two decks.</li>
-    <li>Your presets — the whole instrument, including a copy of the material each preset
-    was holding.</li>
+    <li>Your presets — the whole instrument, with the recorded material or the place of the file
+    each preset was holding.</li>
     <li>Your settings.</li>
   </ul>
-  <p>All of it lives inside the app's own storage on your device. None of it leaves the
-  device, and all of it is removed when you delete the app.</p>
+  <p>Presets and their material are kept in a folder on your device shared only with k.odk's own
+  apps (the Tīwesdæg Audio Unit and Aula), so a preset saved in one appears in the other. None of it
+  leaves the device, and it is removed when the k.odk apps that share it are deleted.</p>
+
+  <h2>The Mac version</h2>
+  <p>The Mac version (app and plug-ins) has HAND too: it uses the Mac's camera in the same way, only
+  while HAND is on, and reads the hands on the Mac (inside a DAW, the DAW's camera permission
+  applies). It has no photograph. The standalone app uses the audio input you choose in I/O only for
+  LIVE and REC; macOS asks for permission first. Files are opened from a window and only read.
+  Presets are kept in your user Library (Application Support / Tiwesdaeg) and in a folder shared with
+  k.odk's own apps. It does not connect to the internet.</p>
 
   <h2>Children</h2>
   <p>This is a musical instrument, safe for any age. Since nothing is collected from anyone,
@@ -115,25 +139,41 @@
     <p class="sub">Tīwesdæg &nbsp;&middot;&nbsp; 音を振動子にするシンセ &nbsp;&middot;&nbsp; k.odk</p>
 
     <div class="lead">
-      <p><strong>このアプリは、何も集めません。</strong>個人情報も、利用状況も、識別子も
-      取得しません。解析も広告も追跡もなく、それらを行う外部のコードも入っていません。
-      ネットワークへの通信も一切行いません。</p>
+      <p><strong>このアプリは、何も集めません。</strong>個人情報も、利用状況も、識別子も、
+      k.odk にも他の誰にも届きません。解析も広告も追跡もクラッシュの報告もアプリ内の購入もなく、
+      それらを行う外部のコードも入っていません。インターネットにはつなぎません。</p>
     </div>
 
     <h2>マイク</h2>
-    <p>Tīwesdæg は音そのものを振動子にする楽器です。録った音が、二基の振動子が読む波形に
-    なります。</p>
-    <p>録った音は端末内のアプリ専用の場所に残ります。アップロードも共有もしませんし、
-    ミュージックライブラリやファイルへ書き出すこともありません。音声認識も使いません。</p>
+    <p>Tīwesdæg は音そのものを振動子にする楽器です。マイクを使うのは、台へ録っているあいだ
+    だけです（一回 12 秒まで）。録った音が、二基の振動子が読む波形になります。初めて録るときに
+    iOS がマイクの許可を尋ねます。ホストアプリの中で Audio Unit として使うときはマイクを使わず、
+    自分の出している音を録ります。</p>
+    <p>録った音は端末内のアプリ専用の場所に残ります。アップロードも共有もせず、どこへも送りません。
+    音声認識も、話した内容や聞こえた内容の解析もしません。</p>
 
-    <h2>カメラ</h2>
-    <p>カメラは任意で、静止画を一枚だけ撮ります。その絵がアプリの地になり、横に読んで
-    制御電圧の列になります。</p>
-    <p>写真はアプリの中にだけあります。写真ライブラリへ保存することも、どこかへ送ることも
-    ありません。顔の検出も画像認識も動画もありません。</p>
+    <h2>カメラ：HAND</h2>
+    <p>HAND は前のカメラで手を読みます。動くのは HAND が入っているあいだだけです。映像は一枚ずつ
+    端末の中で Apple の手の姿勢の認識にかけられ、二つまでの手の関節の位置が分かります。そこから
+    指の曲がり具合と手の位置を出し、その値がつまみを動かします。見つけた点は画面に描きますが、
+    映像そのものは残さず、写真ライブラリへの保存も、動画の記録も、どこかへ送ることもしません。
+    顔や人を見分けることもありません。</p>
+    <p>k.odk のホストアプリ Aula の中で Audio Unit として使うときは、自分ではカメラを開けないため、
+    Aula がカメラを開き、小さな絵（320 × 240 ピクセル）を、端末の中の k.odk のアプリだけが読める
+    フォルダを通して渡します。指の値も Aula が表示するためにそこへ書き戻します。そのフォルダの
+    ものは残らず、端末の外へも出ません。</p>
+
+    <h2>カメラ：写真</h2>
+    <p>カメラのボタンは、後ろのカメラで静止画を一枚だけ撮ります。その絵がアプリの地になり、
+    横に読んで制御電圧の列になります。</p>
+    <p>写真はアプリのメモリの中にだけあり、アプリを閉じれば消えます。端末や写真ライブラリへ
+    保存することも、プリセットに入れることも、どこかへ送ることもありません。</p>
 
     <h2>読み込んだ音声ファイル</h2>
-    <p>録る代わりに、持っている音声ファイルを台へ読み込めます。元のファイルはそのままです。</p>
+    <p>録る代わりに、お手持ちの音声ファイルを台へ読み込めます。ファイルはアプリに読み込まれて
+    素材になり、元のファイルはそのままで、書き換えません。プリセットは読み直せるようにファイルの
+    場所を覚えます。そのファイルが一時の写しだったときは、プリセットのためにアプリが自分の写しを
+    残します。</p>
 
     <h2>外の器（オーディオインターフェース）</h2>
     <p>繋いだときは、その入口と出口を選べます。機器についての情報を集めることも、
@@ -142,11 +182,20 @@
     <h2>端末に保存されるもの</h2>
     <ul>
       <li>録音と、二つの台に入っている素材。</li>
-      <li>控え（プリセット） — 楽器全体と、その控えが持っていた素材の写し。</li>
+      <li>控え（プリセット） — 楽器全体と、その控えが持っていた録音の素材、またはファイルの場所。</li>
       <li>設定。</li>
     </ul>
-    <p>いずれも端末内のアプリ専用の場所にあります。端末の外へ出ることはなく、アプリを
-    削除すればすべて消えます。</p>
+    <p>プリセットと素材は、端末の中の、k.odk のアプリ（Tīwesdæg の Audio Unit と Aula）だけと
+    共有するフォルダに置きます。そのため片方で保存したプリセットがもう片方にも出ます。端末の外へ
+    出ることはなく、それを共有する k.odk のアプリを削除すれば消えます。</p>
+
+    <h2>Mac 版</h2>
+    <p>Mac 版（アプリとプラグイン）にも HAND があり、Mac のカメラを同じように、HAND が入っている
+    あいだだけ使って、Mac の中で手を読みます（DAW の中では、その DAW のカメラの許可に従います）。
+    写真はありません。単体のアプリは、I/O で選んだオーディオ入力を LIVE と REC のときだけ使います
+    （先に macOS が許可を尋ねます）。ファイルはウインドウから開き、読むだけです。プリセットは
+    ユーザーのライブラリ（Application Support / Tiwesdaeg）と、k.odk のアプリと共有するフォルダに
+    置きます。インターネットにはつなぎません。</p>
 
     <h2>お子様の利用について</h2>
     <p>楽器のアプリで、年齢を問わず安全にお使いいただけます。誰からも何も集めていないので、
@@ -160,7 +209,7 @@
   </div>
 
   <footer>
-    Last updated 19 September 2026 &nbsp;&middot;&nbsp; 最終更新 2026年9月19日
+    Last updated 25 December 2026 &nbsp;&middot;&nbsp; 最終更新 2026年12月25日
   </footer>
 
 </main>

@@ -72,9 +72,14 @@
   uploaded, shared, or made available to any other app.</p>
 
   <h2>Microphone</h2>
-  <p>The microphone is used only for the soundtrack of a video, and only while a video is
-  being recorded. The audio is written into that video file and nowhere else. If you do not
-  grant microphone access, video is still recorded, silently.</p>
+  <p>The microphone is used only for the soundtrack of a video. It is first opened when you
+  start your first video; after that it stays connected while the camera is running, but sound
+  is written only while a video is being recorded — at all other times it is discarded at once.
+  The audio is written into that video file and nowhere else. If you do not grant microphone
+  access, video is still recorded, silently.</p>
+  <p>While a video is being recorded, it is written to a temporary file inside the app. When
+  recording stops, it is added to your photo library and the temporary file is deleted (it is
+  also deleted if saving is not allowed).</p>
 
   <h2>Photo library</h2>
   <p>The app asks for add-only access, which lets it save the photographs and videos it takes.
@@ -83,7 +88,7 @@
 
   <h2>What is stored on your device</h2>
   <ul>
-    <li>The era you last selected and the position of the four controls.</li>
+    <li>The era you last selected, photo or video mode, and the position of the four controls.</li>
   </ul>
   <p>That is all, and it lives inside the app&rsquo;s own storage. Photographs and videos you
   take are saved to your photo library and stay there if you delete the app.</p>
@@ -118,9 +123,12 @@
     保存するもの以外は残りません。開発者を含むいかなる第三者にも送信されません。</p>
 
     <h2>マイク</h2>
-    <p>マイクは動画の音声のためだけに、録画しているあいだだけ使用します。録音された音は
-    その動画ファイルの中にのみ含まれます。マイクを許可しない場合でも、無音の動画として
-    撮影できます。</p>
+    <p>マイクは動画の音声のためだけに使用します。最初の動画を撮り始めたときに開き、
+    そのあとはカメラが動いているあいだつながったままになりますが、音を書き込むのは録画して
+    いるあいだだけで、それ以外の音はその場で捨てます。録音された音はその動画ファイルの中にのみ
+    含まれます。マイクを許可しない場合でも、無音の動画として撮影できます。</p>
+    <p>録画中の動画は、アプリ内の一時ファイルに書かれます。録画を止めると写真ライブラリに
+    追加され、一時ファイルは消されます（保存が許可されていないときも消されます）。</p>
 
     <h2>写真ライブラリ</h2>
     <p>撮影した写真と動画を保存するために「追加のみ」の権限を使用します。すでにお持ちの
@@ -129,7 +137,7 @@
 
     <h2>端末内に保存されるもの</h2>
     <ul>
-      <li>最後に選んだ年代と、4つのつまみの位置。</li>
+      <li>最後に選んだ年代、写真か動画か、4つのつまみの位置。</li>
     </ul>
     <p>これだけが、このアプリ専用の領域に保存されます。撮影した写真と動画は写真アプリに
     保存され、アプリを削除しても残ります。</p>
@@ -148,7 +156,7 @@
     &nbsp;&middot;&nbsp; <a href="vgacam-support.html">サポート</a></p>
 
     <footer>
-      Last updated 6 September 2026 &nbsp;&middot;&nbsp; 最終更新 2026年9月6日
+      Last updated 25 December 2026 &nbsp;&middot;&nbsp; 最終更新 2026年12月25日
     </footer>
   </div>
 

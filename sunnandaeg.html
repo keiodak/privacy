@@ -62,37 +62,83 @@
 
   <div class="lead">
     <p><strong>This app collects nothing.</strong> No personal data, no usage data, no
-    identifiers. There is no analytics, no advertising, no tracking, and no third-party code
-    that could do any of those things. The app makes no network connections at all.</p>
+    identifiers reach k.odk or anyone else. There is no analytics, no advertising, no tracking,
+    no crash reporting, no purchases inside the app, and no third-party code that could do any of
+    those things. The app does not connect to the internet. What it can send, it sends only to
+    instruments near you, and only when you turn that on — see Bluetooth and MIDI below.</p>
   </div>
 
   <h2>Camera</h2>
-  <p>Sunnandæg can use the camera to play itself. When camera mode is on, each frame is
-  reduced immediately to a coarse grid of light and movement, and that grid moves the pointers
-  on screen. The frame itself is discarded as soon as it has been measured.</p>
-  <p>No image or video is ever stored, saved to your photo library, or sent anywhere. The
-  camera runs only while camera mode is switched on, and stops when you switch it off.</p>
+  <p>Sunnandæg can use the camera to play itself. The camera runs only while a camera control is
+  on — the camera switch, the sun, or a pad's square (loading a preset that had one on turns it on
+  too) — and stops when they are all off. It uses the front camera unless you switch to the back
+  one. Each frame is reduced at once to a few numbers — brightness, contrast, colour, movement and
+  a coarse grid of light — which move the pads and effects. The frame itself is discarded as soon
+  as it has been measured.</p>
+  <p>No image or video is ever stored, saved to your photo library, or sent anywhere, and no faces
+  or people are recognised. iOS may ask for camera permission when the app first starts, because the
+  camera is prepared then; it does not run until you turn it on.</p>
+  <p>As an Audio Unit inside k.odk's host app Aula, Sunnandæg cannot open the camera itself; Aula
+  opens it and passes a very small picture (64 × 48 pixels) through a folder on your device that
+  only k.odk's own apps can read. It is measured the same way and not kept.</p>
 
   <h2>Microphone</h2>
-  <p>Sunnandæg can record a short piece of sound through the microphone and play it back in
-  grains, as material for the instrument. The recording is written to the app's own private
-  storage on your device. It is not uploaded, shared, or made available to any other app.</p>
-  <p>You can replace or clear the material at any time from within the app, and deleting the
-  app removes it along with everything else.</p>
+  <p>The microphone is used only when you record in Micro Sound. A short piece of sound is recorded
+  into a temporary file inside the app, read into memory and played back in grains as material.
+  While it records, the app's own sound is muted so it does not record itself.</p>
+  <p>The material is kept only if you save a preset while it is loaded (up to 10 seconds of
+  sound goes with the preset). It is not uploaded, shared, or sent anywhere. You can also load
+  a sound file of your own as material instead.</p>
 
   <h2>Motion</h2>
-  <p>The tilt of the device is used to roll the gravity ball inside the pads. It can also be
-  sent to the oscillator as modulation. The readings are used as they arrive and are not
-  recorded.</p>
+  <p>The tilt of the device is read only while a tilt function is on: it rolls the gravity ball
+  inside the pads and can be sent to the oscillator as modulation. The readings are used as they
+  arrive and are not recorded.</p>
+
+  <h2>Bluetooth</h2>
+  <p>Bluetooth is used only in BLE mode, which is off until you turn it on. iOS asks for Bluetooth
+  permission the first time you use it.</p>
+  <ul>
+    <li><strong>CAFE</strong> — the app looks for Ciat-Lonbarde Cafe modules nearby and connects to
+    the ones you choose (up to two). It sends them Sunnandæg's output signals and gates, with a few
+    short control messages, and the Cafe
+    sends back its EARTH value and short timing replies, used only to line the sound up. Nothing
+    else is sent or received.</li>
+    <li><strong>OP-1</strong> — the OP-1 field (or another Bluetooth MIDI instrument) is connected
+    through iOS's own Bluetooth MIDI window. When you set it to play, the app sends it MIDI notes.</li>
+  </ul>
+
+  <h2>MIDI and your local network</h2>
+  <p>When OP-1 is set to play, the same MIDI notes also go to other music apps on this device, and
+  iOS's network MIDI session is switched on: from then on, while the app is running, this device can be seen as a
+  MIDI device by computers on the same Wi-Fi network, and a computer that connects to it receives
+  the notes. Only notes are sent this way — nothing about you or your device.</p>
+
+  <h2>Files</h2>
+  <ul>
+    <li>Sound files you choose for Micro Sound are read into the app; the originals are left where
+    they are.</li>
+    <li><em>Export</em> writes all your presets, with their sound material, into one file, saved
+    where you choose. <em>Import</em> reads such a file back. Nothing happens to these files unless
+    you do it.</li>
+  </ul>
 
   <h2>What is stored on your device</h2>
   <ul>
-    <li>Your presets — the state of every panel, saved when you hold a slot.</li>
-    <li>Your settings — camera and engine options, safe mode.</li>
-    <li>Recorded sound material for Micro Sound.</li>
+    <li>Your presets — the state of every panel — and the sound material saved with them.</li>
+    <li>Your settings — camera and engine options, BLE choices, safe mode.</li>
   </ul>
-  <p>All of it lives inside the app's own storage on your device. None of it leaves the
-  device, and all of it is removed when you delete the app.</p>
+  <p>Presets and their material are kept in a folder on your device shared only with k.odk's own
+  apps (the Sunnandæg Audio Unit and Aula), so a preset saved in one appears in the other. None
+  of it leaves the device unless you export it, and it is removed when the k.odk apps that share it
+  are deleted.</p>
+
+  <h2>The Mac version</h2>
+  <p>The Mac version (app and plug-ins) has no Micro Sound, no Bluetooth and no tilt. It uses the
+  Mac's camera in the same way, only while the camera is on (inside a DAW, the DAW's camera
+  permission applies). The standalone app can use the audio inputs you choose as control signals;
+  they are not recorded. Presets are kept in your user Library (Application Support / Sunnandaeg) and
+  in a folder shared with k.odk's own apps. It does not connect to the internet.</p>
 
   <h2>Children</h2>
   <p>This is a musical instrument, safe for any age. Since nothing is collected from anyone,
@@ -113,36 +159,77 @@
     <p class="sub">Sunnandæg &nbsp;&middot;&nbsp; シンセサイザー &nbsp;&middot;&nbsp; k.odk</p>
 
     <div class="lead">
-      <p><strong>このアプリは、何も集めません。</strong>個人情報も、利用状況も、識別子も
-      取得しません。解析も広告も追跡もなく、それらを行う外部のコードも入っていません。
-      ネットワークへの通信も一切行いません。</p>
+      <p><strong>このアプリは、何も集めません。</strong>個人情報も、利用状況も、識別子も、
+      k.odk にも他の誰にも届きません。解析も広告も追跡もクラッシュの報告もアプリ内の購入もなく、
+      それらを行う外部のコードも入っていません。インターネットにはつなぎません。何かを送るのは、
+      ご自身で入にしたときに、近くの楽器へだけです（下の Bluetooth と MIDI を参照）。</p>
     </div>
 
     <h2>カメラ</h2>
-    <p>Sunnandæg は、カメラで自分自身を演奏させることができます。カメラモードが入っている
-    あいだ、映像はその場で明暗と動きの粗い格子に変換され、その格子が画面のポインターを動かします。
-    映像そのものは、測り終えた時点で捨てられます。</p>
-    <p>画像や動画を保存することも、写真ライブラリへ書き出すことも、どこかへ送ることもありません。
-    カメラが動くのはカメラモードが入っているあいだだけで、切れば止まります。</p>
+    <p>Sunnandæg は、カメラで自分自身を演奏させることができます。カメラが動くのは、カメラの
+    スイッチ・太陽・パッドの四角のどれかが入っているあいだだけで（それが入ったプリセットを
+    呼び出したときも入ります）、すべて切れば止まります。使うのは前のカメラで、切り替えれば後ろの
+    カメラです。映像はその場で、明るさ・コントラスト・色・動き・粗い明暗の格子という数個の値に
+    変えられ、それがパッドやエフェクトを動かします。映像そのものは、測り終えた時点で捨てられます。</p>
+    <p>画像や動画を保存することも、写真ライブラリへ書き出すことも、どこかへ送ることもなく、顔や人を
+    認識することもありません。カメラの下ごしらえを起動時にするため、初回の起動時に iOS がカメラの
+    許可を尋ねることがありますが、入にするまでカメラは動きません。</p>
+    <p>k.odk のホストアプリ Aula の中で Audio Unit として使うときは、自分ではカメラを開けないため、
+    Aula がカメラを開き、とても小さな絵（64 × 48 ピクセル）を、端末の中の k.odk のアプリだけが読める
+    フォルダを通して渡します。同じように測るだけで、残しません。</p>
 
     <h2>マイク</h2>
-    <p>Sunnandæg では、マイクで短い音を録り、それを粒に刻んで演奏の素材にできます。録った音は
-    端末内のアプリ専用の場所に保存されます。アップロードも共有もせず、他のアプリから読めるところ
-    には置きません。</p>
-    <p>素材はアプリ内でいつでも録り直し・消去でき、アプリを削除すれば他のものと一緒に消えます。</p>
+    <p>マイクを使うのは、Micro Sound で録るときだけです。短い音をアプリ内の一時ファイルへ録り、
+    メモリに読み込んで、粒に刻んで素材にします。録っているあいだは、自分の音を拾わないように
+    アプリの音を止めます。</p>
+    <p>素材が残るのは、それを入れたままプリセットを保存したときだけです（最長 10 秒の音が
+    プリセットと一緒に残ります）。アップロードも共有もせず、どこへも送りません。録る代わりに、
+    お手持ちの音声ファイルを素材として読み込むこともできます。</p>
 
     <h2>モーション</h2>
-    <p>端末の傾きは、パッドの中の重力ボールを転がすために使います。オシレーターへの変調としても
-    使えます。届いた値をその場で使うだけで、記録はしません。</p>
+    <p>端末の傾きを読むのは、傾きを使う機能が入っているあいだだけです。パッドの中の重力ボールを
+    転がし、オシレーターへの変調にも使えます。届いた値をその場で使うだけで、記録はしません。</p>
+
+    <h2>Bluetooth</h2>
+    <p>Bluetooth を使うのは BLE モードのときだけで、入にするまでは切です。初めて使うときに
+    iOS が Bluetooth の許可を尋ねます。</p>
+    <ul>
+      <li><strong>CAFE</strong> — 近くの Ciat-Lonbarde Cafe を探し、選んだもの（二台まで）に
+      つなぎます。Sunnandæg の出力の信号とゲートと、短い制御の合図を送り、Cafe からは EARTH の値と、音のずれを
+      合わせるための短い応答が返ってきます。それ以外のものは送りも受け取りもしません。</li>
+      <li><strong>OP-1</strong> — OP-1 field（または他の Bluetooth MIDI 楽器）は、iOS の
+      Bluetooth MIDI の画面からつなぎます。play にすると、アプリはそこへ MIDI のノートを送ります。</li>
+    </ul>
+
+    <h2>MIDI とローカルネットワーク</h2>
+    <p>OP-1 を play にすると、同じ MIDI のノートがこの端末の他の音楽アプリにも送られ、iOS の
+    ネットワーク MIDI が入になります。それ以降アプリが動いているあいだ、同じ Wi-Fi のコンピューターから
+    この端末が MIDI 機器として見え、つないだコンピューターはそのノートを受け取ります。送るのは
+    ノートだけで、あなたや端末についての情報は送りません。</p>
+
+    <h2>ファイル</h2>
+    <ul>
+      <li>Micro Sound に選んだ音声ファイルはアプリに読み込まれ、元のファイルはそのままです。</li>
+      <li><em>Export</em> は、すべてのプリセットを素材ごと一つのファイルに書き出し、選んだ場所へ
+      保存します。<em>Import</em> はそのファイルを読み戻します。ご自身で操作しない限り、これらの
+      ファイルに何かが起きることはありません。</li>
+    </ul>
 
     <h2>端末に保存されるもの</h2>
     <ul>
-      <li>プリセット — 枠を長押しして保存した、各パネルの状態。</li>
-      <li>設定 — カメラやエンジンの選択、セーフモード。</li>
-      <li>Micro Sound で録った音の素材。</li>
+      <li>プリセット — 各パネルの状態と、一緒に保存した音の素材。</li>
+      <li>設定 — カメラやエンジンの選択、BLE の選択、セーフモード。</li>
     </ul>
-    <p>いずれも端末内のアプリ専用の場所にあります。端末の外へ出ることはなく、アプリを削除すれば
-    すべて消えます。</p>
+    <p>プリセットと素材は、端末の中の、k.odk のアプリ（Sunnandæg の Audio Unit と Aula）だけと
+    共有するフォルダに置きます。そのため片方で保存したプリセットがもう片方にも出ます。書き出さない
+    限り端末の外へは出ず、それを共有する k.odk のアプリを削除すれば消えます。</p>
+
+    <h2>Mac 版</h2>
+    <p>Mac 版（アプリとプラグイン）には Micro Sound・Bluetooth・傾きはありません。Mac のカメラを
+    同じように、カメラが入っているあいだだけ使います（DAW の中では、その DAW のカメラの許可に
+    従います）。単体のアプリでは、選んだオーディオ入力を制御の信号として使えます。録音はしません。
+    プリセットはユーザーのライブラリ（Application Support / Sunnandaeg）と、k.odk のアプリと共有する
+    フォルダに置きます。インターネットにはつなぎません。</p>
 
     <h2>お子様の利用について</h2>
     <p>楽器のアプリで、年齢を問わず安全にお使いいただけます。誰からも何も集めていないので、
@@ -158,7 +245,7 @@
   </div>
 
   <footer>
-    Last updated 3 September 2026 &nbsp;&middot;&nbsp; 最終更新 2026年9月3日
+    Last updated 25 December 2026 &nbsp;&middot;&nbsp; 最終更新 2026年12月25日
   </footer>
 
 </main>

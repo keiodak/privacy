@@ -56,20 +56,40 @@
 <a class="back" href="index.html">&larr; All apps / アプリ一覧</a>
 <h1>Privacy Policy</h1>
 <p class="sub">Aula for AUv3 &nbsp;&middot;&nbsp; An AUv3 host, played on a field &nbsp;&middot;&nbsp; k.odk</p>
-<div class="lead"><p>This app collects nothing. No personal data, no usage data, no identifiers. There is no analytics, no advertising, no tracking, and no third-party code that could do any of those things. Aula itself sends nothing over the network.</p></div>
+<div class="lead"><p>k.odk collects nothing from Aula. No account, no analytics, no advertising, no tracking, and no third-party code that does any of those things. Aula works on your device. It uses the network and Bluetooth only for the features listed below, and only while you use them. Nothing reaches k.odk unless you send it yourself (see REPORT).</p></div>
 <h2>Microphone</h2>
-<p>Aula uses the microphone (or an audio interface) only when you choose INPUT as a track's source, so that what comes in can be played through the track. The sound is processed live on your device. It is never recorded unless you press record, and never sent anywhere.</p>
+<p>Aula uses the microphone (or an audio interface) only when you choose INPUT as a track's source, so that what comes in can be played through that track. The sound is processed live on your device. It is recorded only if you press record, and it is never sent anywhere.</p>
 <h2>Camera</h2>
-<p>When CAM is on, Aula looks at a very small, low-resolution picture from the camera and turns its movement and brightness into control values (for example, the SEND levels). The picture is not shown, not stored and not sent anywhere; only those numbers are used, moment by moment, on your device.</p>
+<p>The camera is used only while a camera feature is on: CAM, HAND, CAMERA in TOUCH, or a k.odk plug-in that asks for the camera. Aula reads a small, low-resolution picture and turns its brightness and movement into control values. With HAND, Apple's on-device hand detection finds your fingers; CAMERA in TOUCH can also find where a person is in the picture. All of this happens on your device.</p>
+<p>So that k.odk's own plug-ins can use the camera (a plug-in cannot open it itself), Aula hands them very small pictures through a folder that only k.odk's apps on this device can read. Each picture is overwritten by the next. No picture or video is saved to your photos, kept, or sent off the device.</p>
+<h2>Motion</h2>
+<p>On the iPhone and iPad, TILT reads the device's motion sensors to move things on PLAY. Nothing about it is stored or sent.</p>
+<h2>Bluetooth</h2>
+<ul><li>Bluetooth MIDI: when you turn on a Bluetooth MIDI instrument in NETWORK (an OP-1 field, OP-Z, OP-XY, TX-6 or another one), Aula looks for it and sends it notes, controls and MIDI clock.</li><li>CAFE: when you turn CAFE on, Aula looks for Ciat-Lonbarde Cafes nearby and sends what a track gives to the ones you pick.</li></ul>
+<p>Aula connects only to the devices you choose, and sends them only these musical signals.</p>
+<h2>Local network (Wi-Fi)</h2>
+<ul>
+<li>SYNC (Aula (Wi-Fi sync) in NETWORK): while it is on, Aula can be found by other Aulas nearby under your device's name, and shares with the ones you pair: the tempo, the beat, PLAY and STOP, scenes, and the movement of MODs, sequencers and the conductor. No sound and no files are sent. This link is not encrypted, so use it on a network you trust.</li>
+<li>Ableton Link: when you turn Link on in its settings, Aula shares the tempo, the beat and start/stop with Link apps on the same network.</li>
+<li>OSC: when you turn norns on in NETWORK, Aula sends control values (MOD outputs, SHIFT, track volume and mute, touch pads, notes) to the address you type in or pick from the list, up to fifty times a second. These are plain network messages and are not encrypted.</li>
+<li>WI-FI MIDI: when you turn WI-FI MIDI on, Aula joins Apple's network MIDI session. While it is on, other devices on the network can see it and connect to it, and Aula can connect to the ones you choose.</li>
+</ul>
+<h2>The internet: APPS</h2>
+<p>On the iPhone and iPad, each time you open APPS (or refresh it), Aula asks Apple's App Store (itunes.apple.com) for the latest version of Aula and of the k.odk apps whose plug-ins are installed. That request contains those apps' identifiers and your region's country code; the app icons are then loaded from Apple. As with any web request, Apple receives your IP address. UPDATE opens the App Store's own page. Nothing in this goes to k.odk. If you never open APPS, Aula does not connect to the internet.</p>
+<p>On the Mac, APPS does not connect to anything by itself: PAGE and DOWNLOAD .pkg open k.odk's Gumroad pages in your web browser.</p>
 <h2>MIDI</h2>
-<p>Aula can send and receive MIDI with other apps and devices you connect. It carries notes and controls only.</p>
+<p>Aula can send and receive MIDI with other apps and with devices you connect by cable. It carries notes, controls and clock only.</p>
 <h2>Plug-ins you load</h2>
-<p>Aula hosts AUv3 plug-ins made by others. Each of them is its own app with its own privacy policy; Aula does not give them anything beyond the audio and MIDI it plays through them.</p>
+<p>Aula hosts AUv3 plug-ins made by others. Each of them is its own app with its own privacy policy; Aula gives them only the audio and MIDI it plays through them (and, for k.odk's own plug-ins, the camera values described above).</p>
+<h2>REPORT</h2>
+<p>When you press REPORT, or SEND after Aula has crashed, Aula writes a text file and opens an email to k.odk (kodk.dev@gmail.com) with it attached, or the share sheet if Mail is not set up. The file holds Aula's version, the device model, the system version, figures about how Aula ran (CPU, memory, heat, audio timing, levels) and notes of what happened, which can include the names of plug-ins and the OSC address you set. It contains no audio. Nothing is sent unless you send that email yourself. The last few minutes of these figures are also kept on the device, so that a crash can be reported.</p>
 <h2>What is stored on your device</h2>
-<ul><li>Your session: the tracks, the plug-ins in them and their settings.</li><li>Scenes, presets and MIDI Learn assignments.</li><li>Recordings you make.</li></ul>
-<p>All of it lives inside the app's own storage on your device. None of it leaves the device unless you share it yourself, and all of it is removed when you delete the app.</p>
+<ul><li>Your session: the tracks, the plug-ins in them and their settings.</li><li>Scenes, presets, MIDI Learn assignments and the settings above (including the OSC address).</li><li>Recordings you make: WAV files in Aula's Recordings folder (in the Files app), or in a folder you choose.</li><li>Reports, if you make them.</li></ul>
+<p>Sound files you open are read where they are; the originals are not changed. Everything stays on your device and is removed when you delete the app, except files you put in a folder of your own choosing (if that folder is in iCloud Drive, iCloud stores it as it does any of your files). Nothing leaves the device unless you share it yourself.</p>
+<h2>The Mac version</h2>
+<p>Aula for the Mac does the same, with these differences: there is no TILT; APPS only opens web pages, as above; recordings and reports are written to folders inside your Documents folder.</p>
 <h2>Children</h2>
-<p>This is a musical instrument, safe for any age. Since nothing is collected from anyone, nothing is collected from children either.</p>
+<p>This is a musical instrument, safe for any age. k.odk collects nothing from anyone, children included.</p>
 <h2>Changes</h2>
 <p>If this policy ever changes, the new version will be posted on this page with a new date.</p>
 <h2>Contact</h2>
@@ -77,17 +97,33 @@
 <div class="ja">
 <h1>プライバシーポリシー</h1>
 <p class="sub">Aula for AUv3 &nbsp;&middot;&nbsp; フィールドで演奏する AUv3 ホスト &nbsp;&middot;&nbsp; k.odk</p>
-<div class="lead"><p>このアプリは、何も集めません。個人情報も、利用状況も、識別子も取得しません。解析も広告も追跡もなく、それらを行う外部のコードも入っていません。Aula 自身がネットワークへ何かを送ることもありません。</p></div>
-<h2>マイク</h2><p>マイク（またはオーディオインターフェース）は、トラックのソースに INPUT を選んだときだけ使い、入ってきた音をそのトラックで鳴らします。音は端末の中でその場で処理されます。録音ボタンを押さない限り録音されず、どこにも送られません。</p>
-<h2>カメラ</h2><p>CAM をオンにすると、カメラのごく小さな低解像度の画像から動きや明るさを読み取り、制御の値（SEND の量など）に変えます。画像は表示も保存も送信もされず、使うのはその場の数値だけです。</p>
-<h2>MIDI</h2><p>接続したほかのアプリや機器と MIDI をやりとりできます。運ぶのはノートとコントロールだけです。</p>
-<h2>読み込むプラグイン</h2><p>Aula はほかの作者の AUv3 プラグインを読み込みます。それぞれ別のアプリで、それぞれのプライバシーポリシーがあります。Aula がプラグインに渡すのは、鳴らすための音声と MIDI だけです。</p>
+<div class="lead"><p>k.odk は Aula から何も集めません。アカウントも、解析も、広告も、追跡もなく、それらを行う外部のコードも入っていません。Aula は端末の中で動きます。ネットワークや Bluetooth を使うのは下に挙げる機能だけで、それも使っているあいだだけです。ご自身で送らない限り（REPORT を参照）、k.odk に何かが届くことはありません。</p></div>
+<h2>マイク</h2><p>マイク（またはオーディオインターフェース）は、トラックのソースに INPUT を選んだときだけ使い、入ってきた音をそのトラックで鳴らします。音は端末の中でその場で処理されます。録音ボタンを押したときだけ録音され、どこにも送られません。</p>
+<h2>カメラ</h2><p>カメラを使うのは、CAM・HAND・TOUCH の CAMERA、またはカメラを求める k.odk のプラグインがオンのあいだだけです。小さな低解像度の画像を読み、明るさや動きを制御の値に変えます。HAND では Apple の端末内の手の検出で指を見つけ、TOUCH の CAMERA では画像の中の人の位置も読みます。いずれも端末の中で行われます。</p>
+<p>k.odk のプラグインはカメラを自分で開けないため、Aula がごく小さな画像を、この端末の k.odk のアプリだけが読める共有フォルダを通して渡します。画像は次の画像で上書きされます。写真や動画を写真ライブラリに保存したり、残したり、端末の外へ送ったりすることはありません。</p>
+<h2>モーション</h2><p>iPhone と iPad では、TILT のときに端末のモーションセンサーを読み、PLAY の上のものを動かします。保存も送信もしません。</p>
+<h2>Bluetooth</h2>
+<ul><li>Bluetooth MIDI：NETWORK で Bluetooth MIDI の楽器（OP-1 field、OP-Z、OP-XY、TX-6 など）をオンにすると、その楽器を探し、ノート・コントロール・MIDI クロックを送ります。</li><li>CAFE：CAFE をオンにすると、近くの Ciat-Lonbarde Cafe を探し、選んだ Cafe にトラックの出すものを送ります。</li></ul>
+<p>つなぐのは選んだ機器だけで、送るのはこれらの音楽の信号だけです。</p>
+<h2>ローカルネットワーク（Wi-Fi）</h2>
+<ul>
+<li>SYNC（NETWORK の Aula (Wi-Fi sync)）：オンのあいだ、近くのほかの Aula から端末の名前で見つけられるようになり、ペアにした Aula とテンポ・拍・PLAY と STOP・シーン・MOD やシーケンサーやコンダクターの動きを共有します。音やファイルは送りません。この通信は暗号化されていないので、信頼できるネットワークでお使いください。</li>
+<li>Ableton Link：Link の設定で Link をオンにすると、同じネットワークの Link 対応アプリとテンポ・拍・スタート／ストップを共有します。</li>
+<li>OSC：NETWORK で norns をオンにすると、入力した、または一覧から選んだアドレスへ、制御の値（MOD の出力、SHIFT、トラックの音量とミュート、タッチパッド、ノート）を一秒に最大五十回送ります。ふつうのネットワークのメッセージで、暗号化はされていません。</li>
+<li>WI-FI MIDI：WI-FI MIDI をオンにすると、Apple のネットワーク MIDI セッションに加わります。オンのあいだは、同じネットワークのほかの機器からも見え、接続できます。Aula からは選んだ機器に接続します。</li>
+</ul>
+<h2>インターネット：APPS</h2><p>iPhone と iPad では、APPS を開くたび（または更新したとき）、Aula と、プラグインが入っている k.odk のアプリの最新のバージョンを Apple の App Store（itunes.apple.com）に問い合わせます。送るのはそれらのアプリの識別子と、地域の国コードです。アイコンも Apple から読み込みます。ふつうのウェブの通信と同じく、Apple には IP アドレスが届きます。UPDATE は App Store のページを開きます。k.odk には何も届きません。APPS を開かなければ、Aula はインターネットに接続しません。</p>
+<p>Mac では、APPS は自分からどこにも接続しません。PAGE と DOWNLOAD .pkg は、k.odk の Gumroad のページをウェブブラウザで開きます。</p>
+<h2>MIDI</h2><p>ほかのアプリや、ケーブルでつないだ機器と MIDI をやりとりできます。運ぶのはノート・コントロール・クロックだけです。</p>
+<h2>読み込むプラグイン</h2><p>Aula はほかの作者の AUv3 プラグインを読み込みます。それぞれ別のアプリで、それぞれのプライバシーポリシーがあります。Aula がプラグインに渡すのは、鳴らすための音声と MIDI だけです（k.odk のプラグインには、上に書いたカメラの値も渡します）。</p>
+<h2>REPORT</h2><p>REPORT を押したとき、または Aula が落ちたあとで SEND を押したとき、Aula はテキストのファイルを作り、それを添付した k.odk（kodk.dev@gmail.com）宛てのメールを開きます（メールが設定されていなければ共有シート）。ファイルの中身は、Aula のバージョン、端末の機種、システムのバージョン、Aula の動き方の数値（CPU、メモリ、熱、音の処理の時間、音量）と、起きたことの記録です。記録にはプラグインの名前や、設定した OSC のアドレスが入ることがあります。音は入りません。そのメールをご自身で送らない限り、何も送られません。落ちたときに報告できるよう、直近の数分の数値は端末にも残ります。</p>
 <h2>端末に保存されるもの</h2>
-<ul><li>セッション：トラック、読み込んだプラグインとその設定。</li><li>シーン、プリセット、MIDI Learn の割り当て。</li><li>録音したもの。</li></ul>
-<p>いずれも端末内のアプリ専用の場所にあります。ご自身で共有しない限り端末の外へ出ることはなく、アプリを削除すればすべて消えます。</p>
-<h2>お子様の利用について</h2><p>楽器のアプリで、年齢を問わず安全にお使いいただけます。誰からも何も集めていないので、お子様からも何も集めません。</p>
+<ul><li>セッション：トラック、読み込んだプラグインとその設定。</li><li>シーン、プリセット、MIDI Learn の割り当て、上の各設定（OSC のアドレスを含む）。</li><li>録音したもの：Aula の Recordings フォルダ（「ファイル」アプリで見られます）か、選んだフォルダに WAV で入ります。</li><li>作った REPORT。</li></ul>
+<p>開いた音声ファイルはその場所から読むだけで、元のファイルは変えません。いずれも端末の中にあり、アプリを削除すれば消えます。ただし、ご自身で選んだフォルダに入れたファイルは残ります（そのフォルダが iCloud Drive にあれば、ほかのファイルと同じく iCloud に保存されます）。ご自身で共有しない限り、端末の外へ出ることはありません。</p>
+<h2>Mac 版</h2><p>Mac 版の Aula も同じように動きます。違いは、TILT がないこと、APPS がウェブのページを開くだけであること（上のとおり）、録音と REPORT が「書類」フォルダの中のフォルダに書かれることです。</p>
+<h2>お子様の利用について</h2><p>楽器のアプリで、年齢を問わず安全にお使いいただけます。k.odk は誰からも何も集めていないので、お子様からも何も集めません。</p>
 <h2>変更について</h2><p>この方針を変更する場合は、新しい日付とともにこのページに掲載します。</p>
 <h2>お問い合わせ</h2><p><a href="mailto:kodk.dev@gmail.com">kodk.dev@gmail.com</a> まで。</p>
 </div>
-<p class="sub" style="margin-top:4rem">Last updated 15 November 2026 &nbsp;&middot;&nbsp; 最終更新 2026年11月15日</p>
+<p class="sub" style="margin-top:4rem">Last updated 25 December 2026 &nbsp;&middot;&nbsp; 最終更新 2026年12月25日</p>
 </main></body></html>

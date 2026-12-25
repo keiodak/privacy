@@ -62,36 +62,52 @@
 
   <div class="lead">
     <p><strong>This app collects nothing.</strong> No personal data, no usage data, no
-    identifiers. There is no analytics, no advertising, no tracking, and no third-party code
-    that could do any of those things. The app makes no network connections at all.</p>
+    identifiers reach k.odk or anyone else. There is no analytics, no advertising, no tracking,
+    no crash reporting, and no third-party code that could do any of those things. The app itself
+    opens no network connections; the only contact with the internet is Apple's own App Store check
+    for Pro, described below.</p>
   </div>
 
   <h2>Microphone</h2>
   <p>Sonolens+ is a recorder, so it uses the microphone, or an audio interface you connect,
   while it is open. Until you press Record, the sound is only measured for the meters and kept
   for a few seconds in memory for the pre-roll, then thrown away. When you record, the sound is
-  written to a file on your device. Nothing is sent anywhere, and there is no speech
+  written to a file on your device.</p>
+  <p>When you leave the app, the microphone is closed, unless a recording or a playback is still
+  running; then it stays open until that ends. Nothing is sent anywhere, and there is no speech
   recognition.</p>
 
   <h2>Location</h2>
-  <p>Location is used only if you turn on <em>Geotag</em>. Then the position at the start of
-  each recording is written into that recording's file, so you know where it was made. The app
-  does not track you, keeps no history of places, and sends nothing anywhere. With Geotag off,
-  location is never asked for.</p>
+  <p>Location is used only if you turn on <em>Geotag</em> (it is off at first). With Geotag on,
+  the app asks iOS for a single position when you turn it on, when the app opens or comes back,
+  when you press Record and after each take. The position taken around the start of a recording
+  (or, if none was ready then, one that arrives during it) is written into that recording's file,
+  as latitude, longitude and altitude. This is done for WAV recordings only; CAF, ALAC and AAC
+  files get no position.</p>
+  <p>Only the most recent position is held, in memory. The app does not track you in the
+  background, keeps no history of places, and sends nothing anywhere. With Geotag off, location is
+  never asked for.</p>
+
+  <h2>What is written into each recording</h2>
+  <p>So that a recording explains itself later, each WAV recording carries a short note inside it:
+  the date and time, the microphone or interface name, the recording settings, the iPhone model,
+  the iOS version, the app's version and, with Geotag on, the position. This note travels with the
+  file if you share it. CAF, ALAC and AAC recordings do not get this note.</p>
 
   <h2>What is stored on your device</h2>
   <ul>
-    <li>Your recordings, in the app's Documents folder. You can also see them in the Files
-    app.</li>
-    <li>Your settings — sample rate, format, microphone, pre-roll, preamp and so on.</li>
+    <li>Your recordings, in the app's Documents folder, which you can also see in the Files
+    app. Low-cut copies you make are saved there too.</li>
+    <li>Your settings — sample rate, format, microphone, pre-roll, preamp, Geotag and so on.</li>
   </ul>
   <p>Everything stays on your device and is removed when you delete the app. Recordings leave
-  the device only when you share or export them yourself.</p>
+  the device only when you share them yourself (the share button opens Apple's share sheet), or
+  copy them out through the Files app.</p>
 
   <h2>Purchases</h2>
-  <p>Sonolens+ Pro is bought through Apple's App Store. The payment is handled entirely by Apple;
-  the app only asks the App Store whether this Apple ID owns Pro, and receives no payment or
-  personal details.</p>
+  <p>Sonolens+ Pro is bought through Apple's App Store. The payment is handled entirely by Apple.
+  The app only asks the App Store, through iOS, for Pro's price and whether this Apple ID owns it
+  (Restore asks the same again), and receives no payment or personal details.</p>
 
   <h2>Children</h2>
   <p>This is a recording tool, safe for any age. Since nothing is collected from anyone,
@@ -112,34 +128,48 @@
     <p class="sub">Sonolens+ &nbsp;&middot;&nbsp; フィールドレコーダー &nbsp;&middot;&nbsp; k.odk</p>
 
     <div class="lead">
-      <p><strong>このアプリは、何も集めません。</strong>個人情報も、利用状況も、識別子も
-      取得しません。解析も広告も追跡もなく、それらを行う外部のコードも入っていません。
-      ネットワークへの通信も一切行いません。</p>
+      <p><strong>このアプリは、何も集めません。</strong>個人情報も、利用状況も、識別子も、
+      k.odk にも他の誰にも届きません。解析も広告も追跡もクラッシュの報告もなく、それらを行う
+      外部のコードも入っていません。アプリ自身はネットワークへ通信しません。インターネットに
+      触れるのは、下に書く Apple の App Store による Pro の確認だけです。</p>
     </div>
 
     <h2>マイク</h2>
     <p>録音アプリなので、開いているあいだマイク（または接続したオーディオインターフェース）を
     使います。録音ボタンを押すまでは、メーター表示のために測り、プリロールのために数秒だけ
-    メモリに置いて捨てます。録音すると、音は端末の中のファイルに書き込まれます。どこへも送らず、
-    音声認識も使いません。</p>
+    メモリに置いて捨てます。録音すると、音は端末の中のファイルに書き込まれます。</p>
+    <p>アプリを離れるとマイクは閉じます。ただし録音か再生が続いているときは、それが終わるまで
+    開いたままです。どこへも送らず、音声認識も使いません。</p>
 
     <h2>位置情報</h2>
-    <p>位置情報は <em>Geotag</em> を入にしたときだけ使います。そのとき、録音を始めた場所を
-    その録音ファイルの中に書き込みます。行動を追跡することも、場所の履歴を残すことも、
-    どこかへ送ることもありません。Geotag が切のときは、位置情報の許可を求めません。</p>
+    <p>位置情報は <em>Geotag</em> を入にしたときだけ使います（最初は切です）。Geotag が入のとき、
+    入にしたとき・アプリを開いたとき（戻ったとき）・録音ボタンを押したとき・録り終えたあとに、
+    iOS に一度だけ現在地を尋ねます。録音を始めたころの位置（そのときまだ無ければ、録音中に
+    届いた位置）を、その録音ファイルの中に緯度・経度・高度として書き込みます。これは WAV で
+    録ったときだけで、CAF・ALAC・AAC のファイルには位置を入れません。</p>
+    <p>覚えておくのは直近の一か所だけで、メモリの中です。裏で行動を追うことも、場所の履歴を
+    残すことも、どこかへ送ることもありません。Geotag が切のときは、位置情報の許可を求めません。</p>
+
+    <h2>録音ファイルに書き込まれるもの</h2>
+    <p>あとで録音の素性が分かるように、各 WAV ファイルの中に短い記録を入れます ―― 日時、
+    マイクまたはインターフェースの名前、録音の設定、iPhone の機種、iOS のバージョン、
+    アプリのバージョン、そして Geotag が入なら位置。ファイルを共有すると、この記録も一緒に
+    渡ります。CAF・ALAC・AAC で録ったファイルには、この記録は入りません。</p>
 
     <h2>端末に保存されるもの</h2>
     <ul>
-      <li>録音したファイル（アプリの書類フォルダ。「ファイル」アプリからも見られます）。</li>
-      <li>設定 — サンプルレート、形式、マイク、プリロール、プリアンプなど。</li>
+      <li>録音したファイル（アプリの書類フォルダ。「ファイル」アプリからも見られます）。
+      ローカットをかけて作った写しもここに入ります。</li>
+      <li>設定 — サンプルレート、形式、マイク、プリロール、プリアンプ、Geotag など。</li>
     </ul>
     <p>いずれも端末の中にあり、アプリを削除すると消えます。録音が端末の外へ出るのは、
-    ご自身で共有・書き出しをしたときだけです。</p>
+    ご自身で共有したとき（共有ボタンで Apple の共有シートが開きます）か、「ファイル」アプリから
+    持ち出したときだけです。</p>
 
     <h2>購入について</h2>
     <p>Sonolens+ Pro は Apple の App Store から購入します。支払いはすべて Apple が扱います。
-    アプリは、この Apple ID が Pro を持っているかを App Store に確かめるだけで、支払いの情報や
-    個人情報は受け取りません。</p>
+    アプリは iOS を通して、Pro の価格と、この Apple ID が Pro を持っているかを App Store に
+    確かめるだけで（Restore も同じ確認です）、支払いの情報や個人情報は受け取りません。</p>
 
     <h2>お子様の利用について</h2>
     <p>録音のための道具で、年齢を問わず安全にお使いいただけます。誰からも何も集めて
@@ -155,7 +185,7 @@
   </div>
 
   <footer>
-    Last updated 11 October 2026 &nbsp;&middot;&nbsp; 最終更新 2026年10月11日
+    Last updated 25 December 2026 &nbsp;&middot;&nbsp; 最終更新 2026年12月25日
   </footer>
 
 </main>

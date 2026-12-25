@@ -61,42 +61,58 @@
   <p class="sub">Humusmus &nbsp;&middot;&nbsp; Sounds that grow into each other &nbsp;&middot;&nbsp; k.odk</p>
 
   <div class="lead">
-    <p><strong>This app collects nothing.</strong> No personal data, no usage data, no
+    <p><strong>k.odk collects nothing from Humusmus.</strong> No personal data, no usage data, no
     identifiers. There is no analytics, no advertising, no tracking, and no third-party code
-    that could do any of those things. The app makes no network connections at all.</p>
+    that could do any of those things. The app makes no network connections at all. Nothing
+    reaches k.odk unless you send a report yourself (see REPORT).</p>
   </div>
 
   <h2>Microphone</h2>
-  <p>Humusmus can record a sound into one of its eight tracks. That is the only thing the
-  microphone is used for.</p>
+  <p>Humusmus uses the microphone only to record a sound into one of its eight tracks, while
+  you are recording into it. On the Mac, it records from the input you choose in the settings. Used as a
+  plug-in inside a host, it never opens a microphone of its own.</p>
   <p>Recordings are held in the app's memory while it runs. They are written to your device
   only if you keep them yourself (a preset, a palette's save, or TAKE &mdash; see below). They are never
   uploaded, shared or sent anywhere. There is no speech recognition and no analysis of what was
   said or heard.</p>
 
   <h2>Camera</h2>
-  <p>The camera is optional: it is used only while the moon is on. The front camera is read
-  at a small size, and only its brightness, motion and detail are taken from it to move the
-  sounds.</p>
+  <p>The camera is optional: it is used only while MOON is on. The front camera (on the Mac, its
+  camera) is read at a small size, about fifteen pictures a second, and only the brightness,
+  motion and detail of a few parts of the picture are taken from it to move the sounds.</p>
   <p>No picture or video is ever stored, saved to your photo library, uploaded or sent
   anywhere. No face detection and no image recognition.</p>
 
   <h2>Audio files you load</h2>
   <p>You can load sound files, or point the app at a folder of them. They are read into the
   app as material. The originals are left where they are, unchanged, and nothing about them is
-  reported anywhere. A file you put into a palette is copied into the app's own storage on
-  your device, so the palette still works if the original moves.</p>
+  reported anywhere. A copy of each file you load is kept in a folder on your device that
+  only k.odk's apps can reach, so that Humusmus's plug-in (in Aula or another host) can use the
+  same sounds. A file you put into a palette is also copied into the app's own storage, so the
+  palette still works if the original moves.</p>
 
-  <h2>The purchase</h2>
-  <p>Unlocking every track is an in-app purchase made through Apple. Apple handles the
-  payment; the app only asks the App Store whether the purchase has been made. No payment
-  details or account information ever reach the developer.</p>
+  <h2>No purchases</h2>
+  <p>Humusmus has no in-app purchase: every track is open to everyone who has the app. The app
+  does not contact the App Store and holds no payment or account information.</p>
+
+  <h2>REPORT</h2>
+  <p>While it runs, Humusmus keeps, in its memory, a short log of how it has been running over
+  the last hour: a line a second with figures such as timing, load and sound levels, and notes
+  of what happened. It holds no sound and no recordings, and it is gone when the app quits.
+  Only when you press report in the manual is it written to a file, together with the device
+  model, the system version and the app's version. On the iPhone and iPad, an email to k.odk
+  (kodk.dev@gmail.com) or the share sheet then opens with it attached; on the Mac, the file is
+  put in Music &rarr; Humusmus and shown in the Finder. Nothing is sent unless you send it
+  yourself.</p>
 
   <h2>What is stored on your device</h2>
-  <p>Only what you choose to keep, and only on this device, inside the app's own storage:
-  presets you save, the ten palettes (their sound files and, if saved, their settings),
-  and recordings you make with TAKE (WAV files you can see in Files &rarr; On My iPhone &rarr;
-  Humusmus). Deleting the app deletes all of it. Nothing is ever sent anywhere.</p>
+  <p>Only what you choose to keep, and only on this device: presets you save, the ten palettes
+  (their sound files and, if saved, their settings), the copies of sound files you loaded,
+  and recordings you make with TAKE (WAV files you can see in Files &rarr;
+  On My iPhone &rarr; Humusmus; on the Mac, in Music &rarr; Humusmus; made inside a host, with
+  the loaded sounds). Used as a plug-in, its settings are saved by your host, inside your
+  project. Deleting the app deletes what is in its own storage; files in your Music folder on
+  the Mac stay until you delete them. Nothing is ever sent anywhere.</p>
 
   <h2>Children</h2>
   <p>This is a musical instrument, safe for any age. Since nothing is collected from anyone,
@@ -115,37 +131,52 @@
     <p class="sub">Humusmus &nbsp;&middot;&nbsp; 音が互いに育ちあう楽器 &nbsp;&middot;&nbsp; k.odk</p>
 
     <div class="lead">
-      <p><strong>このアプリは、何も集めません。</strong>個人情報も、利用状況も、識別子も
+      <p><strong>k.odk は Humusmus から何も集めません。</strong>個人情報も、利用状況も、識別子も
       取得しません。解析も広告も追跡もなく、それらを行う外部のコードも入っていません。
-      ネットワークへの通信も一切行いません。</p>
+      ネットワークへの通信も一切行いません。ご自身でレポートを送らない限り（REPORT を参照）、
+      k.odk に何かが届くことはありません。</p>
     </div>
 
     <h2>マイク</h2>
-    <p>八つのトラックのどれかへ音を録るためだけに使います。</p>
+    <p>八つのトラックのどれかへ音を録っているあいだだけ使います。Mac では、
+    設定で選んだ入力から録ります。ホストの中でプラグインとして使うときは、自分でマイクを開くことは
+    ありません。</p>
     <p>録った音は、アプリが動いているあいだその中に置かれます。端末へ保存されるのは、ご自身で
     残したとき（プリセット、パレットの save、TAKE。下を参照）だけです。アップロードや共有、どこかへ送ることは
     ありません。音声認識も使いません。</p>
 
     <h2>カメラ</h2>
-    <p>カメラは任意で、月を点けているあいだだけ使います。前面カメラを小さく読み、明るさ・
-    動き・細かさだけを取り出して音を動かします。</p>
+    <p>カメラは任意で、MOON を点けているあいだだけ使います。前面カメラ（Mac ではそのカメラ）を
+    小さく、一秒に十五枚ほど読み、画像のいくつかの部分の明るさ・動き・細かさだけを取り出して音を動かします。</p>
     <p>写真も動画も保存しません。写真ライブラリへの保存、アップロード、送信もありません。
     顔の検出も画像認識もありません。</p>
 
     <h2>読み込んだ音声ファイル</h2>
     <p>音声ファイルや、それの入ったフォルダを読み込めます。素材としてアプリへ読み込むだけで、
-    元のファイルはそのままです。パレットに入れたファイルは、元のファイルが動いても使えるよう、
-    端末内のアプリの領域にコピーされます。</p>
+    元のファイルはそのままです。読み込んだファイルは、Humusmus のプラグイン（Aula などのホストの中）でも
+    同じ音を使えるよう、この端末の k.odk のアプリだけが届くフォルダにコピーが置かれます。
+    パレットに入れたファイルは、元のファイルが動いても使えるよう、アプリの領域にもコピーされます。</p>
 
     <h2>購入について</h2>
-    <p>すべてのトラックを使えるようにする購入は、Apple を通したアプリ内課金です。支払いは Apple が扱い、
-    アプリは購入済みかどうかを App Store に尋ねるだけです。支払いや Apple ID の情報が開発者に
-    届くことはありません。</p>
+    <p>Humusmus にアプリ内課金はありません。アプリを持っている方は、すべてのトラックを使えます。
+    アプリは App Store に問い合わせることもなく、支払いやアカウントの情報も持ちません。</p>
+
+    <h2>REPORT</h2>
+    <p>Humusmus は動いているあいだ、直近一時間の動き方の短い記録をメモリの中に持っています。
+    一秒に一行の、処理の時間・負荷・音量などの数値と、起きたことの記録です。音や録音は入らず、
+    アプリを終えると消えます。マニュアルの report を押したときだけ、端末の機種、システムのバージョン、
+    アプリのバージョンと一緒にファイルに書かれます。iPhone と iPad では、それを添付した
+    k.odk（kodk.dev@gmail.com）宛てのメールか共有シートが開きます。Mac では「ミュージック」→ Humusmus に
+    置かれ、Finder で示されます。ご自身で送らない限り、何も送られません。</p>
 
     <h2>端末に保存されるもの</h2>
-    <p>ご自身で残したものだけが、この端末のアプリの領域に保存されます。保存したプリセット、十の
-    パレット（音声ファイルと、save した場合はその設定）、TAKE で録った音（「ファイル」→「このiPhone内」→
-    Humusmus に WAV で入ります）です。アプリを削除するとすべて消えます。どこかへ送られることはありません。</p>
+    <p>ご自身で残したものだけが、この端末に保存されます。保存したプリセット、十の
+    パレット（音声ファイルと、save した場合はその設定）、読み込んだ音声ファイルのコピー、
+    TAKE で録った音（「ファイル」→「このiPhone内」→ Humusmus に WAV で入ります。Mac では
+    「ミュージック」→ Humusmus、ホストの中で録ったものは読み込んだ音と一緒に置かれます）です。
+    プラグインとして使うときは、設定はホストのプロジェクトの中に保存されます。アプリを削除すると、
+    アプリの領域のものは消えます。Mac の「ミュージック」フォルダのファイルは、ご自身で消すまで残ります。
+    どこかへ送られることはありません。</p>
 
     <h2>お子様の利用について</h2>
     <p>楽器のアプリで、年齢を問わず安全にお使いいただけます。誰からも何も集めていないので、
@@ -159,7 +190,7 @@
   </div>
 
   <footer>
-    Last updated 27 October 2026 &nbsp;&middot;&nbsp; 最終更新 2026年10月27日
+    Last updated 25 December 2026 &nbsp;&middot;&nbsp; 最終更新 2026年12月25日
   </footer>
 
 </main>

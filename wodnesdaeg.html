@@ -62,27 +62,49 @@
 
   <div class="lead">
     <p><strong>This app collects nothing.</strong> No personal data, no usage data, no
-    identifiers. There is no analytics, no advertising, no tracking, and no third-party code
-    that could do any of those things. The app makes no network connections at all.</p>
+    identifiers reach k.odk or anyone else. There is no analytics, no advertising, no tracking,
+    no crash reporting, no purchases inside the app, and no third-party code that could do any of
+    those things. The app does not connect to the internet.</p>
   </div>
 
-  <h2>Microphone</h2>
-  <p>The microphone is optional, and it is used only as a trigger. Wōdnesdæg listens for a
-  sound in the room — a clap, a voice — and steps the music on when one arrives. Only the
-  loudness of the incoming signal is measured; the sound itself is not kept.</p>
-  <p>Nothing is recorded, nothing is written to disk, and nothing is sent anywhere. There is no
-  speech recognition and no analysis of what was said.</p>
+  <h2>Microphone (LIVE)</h2>
+  <p>The microphone is used only while LIVE is on. Then the sound coming in (from the microphone or a
+  connected audio input) is played through the instrument as it happens, in place of a file. iOS asks
+  for microphone permission the first time you turn LIVE on.</p>
+  <p>The incoming sound is only held for a moment in memory while it is played, and is not saved,
+  unless you record the app's output with REC (below) while LIVE is on. Nothing is sent anywhere,
+  and there is no speech recognition.</p>
+
+  <h2>Recording (REC)</h2>
+  <p>REC, in the MIX panel, records what the app plays — including LIVE sound, if LIVE is on — into
+  a 24-bit WAV file. It is saved in the app's Recordings folder, which you can see in the Files app
+  (On My iPhone / iPad › Wōdnesdæg). When you stop, Apple's share sheet opens so you can save the
+  file elsewhere, AirDrop it or send it to another app; it goes only where you choose. If you close
+  the share sheet, the file simply stays in the Recordings folder.</p>
 
   <h2>Audio files you load</h2>
-  <p>You can read a sound file into the deck. The file is read into the app and used as
-  material. The original is left where it is, and nothing about it is reported anywhere.</p>
+  <p>You can read a sound file into a deck. The app receives a copy of it from the Files app and
+  uses it as material; the original is left where it is and is not changed.</p>
 
   <h2>What is stored on your device</h2>
   <ul>
-    <li>Your settings, and whatever material is currently loaded.</li>
+    <li>Your settings, and the material currently loaded.</li>
+    <li>Your presets, with a copy of the sound each deck held when you saved them.</li>
+    <li>Preset files you save by name, in the app's Presets folder.</li>
+    <li>Your REC recordings, in the Recordings folder.</li>
   </ul>
-  <p>All of it lives inside the app's own storage on your device. None of it leaves the
-  device, and all of it is removed when you delete the app.</p>
+  <p>Presets and their sounds are kept in a folder on your device shared only with k.odk's own apps
+  (the Wōdnesdæg Audio Unit and Aula), so a preset saved in one appears in the other. If an earlier
+  version had left sound files in that shared folder, an update moves them once into the app's own
+  folder (k.odk Sounds) so you can keep or delete them. None of this leaves the device unless you
+  share or copy it out yourself, and it is removed when you delete the app (the shared presets, when
+  the k.odk apps that share them are deleted).</p>
+
+  <h2>The Mac version</h2>
+  <p>The Mac version (app and plug-ins) has LIVE: the standalone app plays the audio input you choose
+  in I/O through the instrument, after macOS asks for permission, and does not record it. Files are
+  opened from a window and only read. Presets are kept in your user Library (Application Support /
+  Wodnesdaeg) and in a folder shared with k.odk's own apps. It does not connect to the internet.</p>
 
   <h2>Children</h2>
   <p>This is a musical instrument, safe for any age. Since nothing is collected from anyone,
@@ -101,27 +123,49 @@
     <p class="sub">Wōdnesdæg &nbsp;&middot;&nbsp; 和音のドローン &nbsp;&middot;&nbsp; k.odk</p>
 
     <div class="lead">
-      <p><strong>このアプリは、何も集めません。</strong>個人情報も、利用状況も、識別子も
-      取得しません。解析も広告も追跡もなく、それらを行う外部のコードも入っていません。
-      ネットワークへの通信も一切行いません。</p>
+      <p><strong>このアプリは、何も集めません。</strong>個人情報も、利用状況も、識別子も、
+      k.odk にも他の誰にも届きません。解析も広告も追跡もクラッシュの報告もアプリ内の購入もなく、
+      それらを行う外部のコードも入っていません。インターネットにはつなぎません。</p>
     </div>
 
-    <h2>マイク</h2>
-    <p>マイクは任意で、引き金としてだけ使います。部屋の音（手を叩く、声を出す）を
-    聞いて、音楽を次へ進めます。測っているのは入ってくる信号の大きさだけで、音そのものは
-    残しません。</p>
-    <p>録音も保存もせず、どこかへ送ることもありません。音声認識も使いません。</p>
+    <h2>マイク（LIVE）</h2>
+    <p>マイクを使うのは LIVE が入っているあいだだけです。そのあいだ、入ってくる音（マイク、
+    または接続したオーディオ入力）を、ファイルの代わりにその場で楽器に通して鳴らします。初めて
+    LIVE を入にしたときに iOS がマイクの許可を尋ねます。</p>
+    <p>入ってくる音は、鳴らすあいだメモリにほんの一瞬置くだけで、保存しません。ただし LIVE を
+    入にしたまま REC（下）でアプリの出音を録ると、その音も録音に入ります。どこへも送らず、
+    音声認識も使いません。</p>
+
+    <h2>録音（REC）</h2>
+    <p>MIX のパネルの REC は、アプリが鳴らしている音（LIVE が入っていればその音も）を 24bit の
+    WAV に録ります。アプリの Recordings フォルダに保存され、「ファイル」アプリ（この iPhone / iPad
+    内 › Wōdnesdæg）から見えます。止めると Apple の共有シートが開き、別の場所への保存・AirDrop・
+    他のアプリへの受け渡しができます。行き先はご自身で選んだところだけです。共有シートを閉じれば、
+    ファイルは Recordings フォルダに残るだけです。</p>
 
     <h2>読み込んだ音声ファイル</h2>
-    <p>音声ファイルを台へ読み込めます。ファイルはアプリの中へ読み込まれ、元の
-    ファイルはそのままです。その内容がどこかへ通知されることはありません。</p>
+    <p>音声ファイルを台へ読み込めます。アプリは「ファイル」アプリからその写しを受け取って素材に
+    します。元のファイルはそのままで、書き換えません。</p>
 
     <h2>端末に保存されるもの</h2>
     <ul>
       <li>設定と、いま読み込んでいる素材。</li>
+      <li>プリセット — 保存したときに各台が持っていた音の写しも一緒に。</li>
+      <li>名前を付けて保存したプリセットのファイル（アプリの Presets フォルダ）。</li>
+      <li>REC の録音（Recordings フォルダ）。</li>
     </ul>
-    <p>いずれも端末内のアプリ専用の場所にあります。端末の外へ出ることはなく、アプリを
-    削除すればすべて消えます。</p>
+    <p>プリセットとその音は、端末の中の、k.odk のアプリ（Wōdnesdæg の Audio Unit と Aula）だけと
+    共有するフォルダに置きます。そのため片方で保存したプリセットがもう片方にも出ます。以前の
+    バージョンがその共有フォルダに音声ファイルを残していた場合は、アップデートの際に一度だけ
+    アプリ専用のフォルダ（k.odk Sounds）へ移し、残すか消すかを選べるようにします。いずれもご自身で
+    共有・持ち出しをしない限り端末の外へは出ず、アプリを削除すれば消えます（共有のプリセットは、
+    それを共有する k.odk のアプリを削除したときに消えます）。</p>
+
+    <h2>Mac 版</h2>
+    <p>Mac 版（アプリとプラグイン）にも LIVE があります。単体のアプリは、macOS が許可を尋ねた
+    あと、I/O で選んだオーディオ入力を楽器に通して鳴らし、録音はしません。ファイルはウインドウ
+    から開き、読むだけです。プリセットはユーザーのライブラリ（Application Support / Wodnesdaeg）と、
+    k.odk のアプリと共有するフォルダに置きます。インターネットにはつなぎません。</p>
 
     <h2>お子様の利用について</h2>
     <p>楽器のアプリで、年齢を問わず安全にお使いいただけます。誰からも何も集めていないので、
@@ -135,7 +179,7 @@
   </div>
 
   <footer>
-    Last updated 19 September 2026 &nbsp;&middot;&nbsp; 最終更新 2026年9月19日
+    Last updated 25 December 2026 &nbsp;&middot;&nbsp; 最終更新 2026年12月25日
   </footer>
 
 </main>

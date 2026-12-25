@@ -61,24 +61,41 @@
   <p class="sub">Speculae &nbsp;&middot;&nbsp; Two feedback oscillators &nbsp;&middot;&nbsp; k.odk</p>
 
   <div class="lead">
-    <p><strong>This app collects nothing.</strong> No personal data, no usage data, no
+    <p><strong>k.odk collects nothing from Speculae.</strong> No personal data, no usage data, no
     identifiers. There is no analytics, no advertising, no tracking, and no third-party code
-    that could do any of those things. The app makes no network connections at all.</p>
+    that could do any of those things. Speculae makes no internet or network connections. The
+    only thing it ever sends off the device is sound, over Bluetooth, to a Cafe you pick (see
+    Bluetooth).</p>
   </div>
 
   <h2>Camera and microphone</h2>
   <p>Speculae does not use the camera or the microphone. It never asks for either, and it never
   opens them. The sound you hear is made entirely inside the app.</p>
 
+  <h2>Bluetooth</h2>
+  <p>Only when you turn cafe on (at the top of the manual), Speculae looks for Ciat-Lonbarde
+  Cafes nearby and sends the one or two you pick what you choose for each of their inputs:
+  Speculae's sound (at a low sample rate), where your finger is, or its pulses. Nothing else is
+  sent, and nothing is received but the Cafe's own timing reports. cafe is off each time the
+  app starts.</p>
+
   <h2>What is stored on your device</h2>
   <ul>
-    <li>The points on the mosaic and the fold's settings.</li>
+    <li>The points on the mosaic, the fold's settings and the presets you keep.</li>
     <li>Your memories &mdash; the sounds you kept on the mosaic, and what the app has learned
     from them.</li>
+    <li>The cafe line up setting.</li>
+    <li>If you hold the manual key for a few seconds, Speculae starts (and, held again, stops)
+    writing the positions of its controls &mdash; numbers only, no sound &mdash; into files in
+    its Documents folder (Files &rarr; On My iPhone &rarr; Speculae). This is for comparing the
+    app with the hardware circuit; it stops by itself after ten minutes.</li>
   </ul>
   <p>All of it lives inside the app's own storage on your device. None of it leaves the
-  device, and all of it is removed when you delete the app. The key at the bottom left also
-  lets every memory go.</p>
+  device unless you share a file yourself, and all of it is removed when you delete the app.
+  The key at the bottom left also lets every memory go. Used as an Audio Unit plug-in, its
+  settings are saved by your host, inside your project; the plug-in also writes its version
+  number to a folder shared by k.odk's apps on the device, so that Aula can show it. The Mac
+  version works the same way.</p>
 
   <h2>Children</h2>
   <p>This is a musical instrument, safe for any age. Since nothing is collected from anyone,
@@ -97,22 +114,35 @@
     <p class="sub">Speculae &nbsp;&middot;&nbsp; 二つのフィードバック・オシレーター &nbsp;&middot;&nbsp; k.odk</p>
 
     <div class="lead">
-      <p><strong>このアプリは、何も集めません。</strong>個人情報も、利用状況も、識別子も
+      <p><strong>k.odk は Speculae から何も集めません。</strong>個人情報も、利用状況も、識別子も
       取得しません。解析も広告も追跡もなく、それらを行う外部のコードも入っていません。
-      ネットワークへの通信も一切行いません。</p>
+      インターネットやネットワークへの通信も行いません。端末の外へ送るのは、選んだ Cafe へ
+      Bluetooth で送る音だけです（Bluetooth を参照）。</p>
     </div>
 
     <h2>カメラとマイク</h2>
     <p>Speculae はカメラもマイクも使いません。許可を求めることも、開くこともありません。
     聞こえる音は、すべてアプリの中で作られています。</p>
 
+    <h2>Bluetooth</h2>
+    <p>マニュアルの上の cafe をオンにしたときだけ、近くの Ciat-Lonbarde Cafe を探し、選んだ一台か
+    二台へ、それぞれの入力に選んだもの（Speculae の音（低いサンプルレートで）、指の位置、パルス）を
+    送ります。ほかには何も送らず、受け取るのは Cafe からのタイミングの知らせだけです。
+    cafe はアプリを起動するたびにオフから始まります。</p>
+
     <h2>端末に保存されるもの</h2>
     <ul>
-      <li>モザイクの上の点と、掛け算器の設定。</li>
+      <li>モザイクの上の点、掛け算器の設定、保存したプリセット。</li>
       <li>記憶 &mdash; モザイクに残した音と、そこからアプリが学んだもの。</li>
+      <li>cafe の line up の設定。</li>
+      <li>マニュアルのキーを数秒押し続けると、操作子の位置（数値だけで、音は入りません）を
+      Documents フォルダ（「ファイル」→「このiPhone内」→ Speculae）のファイルに書き始めます
+      （もう一度押し続けると止まります）。アプリと実機の回路を比べるためのもので、十分で自動で止まります。</li>
     </ul>
-    <p>いずれも端末内のアプリ専用の場所にあります。端末の外へ出ることはなく、アプリを
-    削除すればすべて消えます。左下の鍵でも、記憶をすべて手放せます。</p>
+    <p>いずれも端末内のアプリ専用の場所にあります。ご自身でファイルを共有しない限り端末の外へ出ることはなく、
+    アプリを削除すればすべて消えます。左下の鍵でも、記憶をすべて手放せます。Audio Unit のプラグインとして
+    使うときは、設定はホストのプロジェクトの中に保存されます。プラグインは、Aula が示せるよう、k.odk の
+    アプリが共有する端末内のフォルダにバージョン番号も書きます。Mac 版も同じです。</p>
 
     <h2>お子様の利用について</h2>
     <p>楽器のアプリで、年齢を問わず安全にお使いいただけます。誰からも何も集めていないので、
@@ -126,7 +156,7 @@
   </div>
 
   <footer>
-    Last updated 11 October 2026 &nbsp;&middot;&nbsp; 最終更新 2026年10月11日
+    Last updated 25 December 2026 &nbsp;&middot;&nbsp; 最終更新 2026年12月25日
   </footer>
 
 </main>
