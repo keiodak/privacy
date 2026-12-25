@@ -69,14 +69,16 @@
 
   <h2>Nothing is playing</h2>
   <p>The instrument starts as a single plain sine and stays there until you move something.
-  Drag the four XY pads: the left pair open the three folding stages and the feedback,
-  the right pair set the pan blend and how far the filter follows the sound. If you still
-  hear nothing, check the volume and the Ceil slider in the output panel.</p>
+  Drag the four XY pads: the top two open the three folding stages and the feedback,
+  the bottom left sets how the feedback acts on the oscillator, and the bottom right sets
+  the pan and the filter. If you still hear nothing, check the device volume and VOL in the
+  EQ panel.</p>
 
   <h2>It got loud, or it started screaming</h2>
   <p>Raising Q while the filter is being modulated quickly is the usual cause. Pull the Q
-  slider down, or set the shift register's destination to &ldquo;&mdash;&rdquo; so it stops
-  moving the cutoff. Press INIT to return everything to the plain sine.</p>
+  bar down, or in MOD set the shift register's destination (SR) to &ldquo;&mdash;&rdquo; so it
+  stops moving the filter. Reset in SETTING turns the effects and the feedback off; Init in
+  SETTING returns everything to how the app starts.</p>
 
   <h2>The sound keeps going after I leave the app</h2>
   <p>That is on purpose &mdash; the instrument keeps sounding in the background so a drone can
@@ -85,16 +87,20 @@
 
   <h2>The camera does nothing</h2>
   <p>Open Settings &gt; Privacy &amp; Security &gt; Camera and make sure Sunnand&aelig;g is
-  allowed. The camera only runs while camera mode is switched on, and it moves the pointers
-  on the pads rather than showing a picture.</p>
+  allowed. Then check the Camera switch in SETTING. The camera runs only while the sun
+  (between the pads) or a pad's camera button is on, and it moves the pointers on the pads
+  rather than showing a picture.</p>
 
   <h2>Micro Sound has no material</h2>
-  <p>Record something first: hold the centre button to capture through the microphone. If the
-  app never asked for microphone permission, delete it and install it again.</p>
+  <p>Open GRAIN and choose a Source: INT (hold HOLD TO REC to record the instrument itself),
+  EXT (RECORD / STOP, through the microphone) or FILE (LOAD&hellip;). Then turn the grains on
+  with the switch in the Grains card. If EXT records nothing, check Settings &gt; Privacy &amp;
+  Security &gt; Microphone.</p>
 
   <h2>My presets disappeared</h2>
-  <p>Presets are saved when you hold a slot, and they live only on your device. Deleting the
-  app deletes them with it.</p>
+  <p>Presets are saved when you hold a number in SETTING, and they live on your device.
+  Check the letter key (A&ndash;H): each layer has its own numbers. Deleting the app deletes them
+  with it, so use Export in SETTING to keep a copy as a file.</p>
 
   <h2>Can I export the sound?</h2>
   <p>Not yet. Sunnand&aelig;g records into itself for Micro Sound but cannot write a file out.
@@ -117,14 +123,15 @@
 
     <h2>音が鳴りません</h2>
     <p>立ち上がりは素の正弦一本で、何かを動かすまでそのままです。
-    四枚の XY 板を動かしてください。左の二枚が三段の折り返しと帰還、
-    右の二枚が定位とフィルターの追従量です。それでも鳴らないときは、
-    音量と出口の Ceil を確かめてください。</p>
+    四枚の XY パッドを動かしてください。上の二枚が三段の折り返しと帰還、
+    左下が帰還のかかり方、右下が定位とフィルターです。それでも鳴らないときは、
+    端末の音量と EQ パネルの VOL を確かめてください。</p>
 
     <h2>音が大きすぎる・発振する</h2>
     <p>フィルターが速く揺されているところへ Q を上げるのが原因です。
-    Q を下げるか、シフトレジスタの送り先を「—」にしてカットオフを
-    振らないようにしてください。INIT を押せば、素の正弦に戻ります。</p>
+    Q を下げるか、MOD でシフトレジスタの送り先（SR）を「—」にしてフィルターを
+    振らないようにしてください。SETTING の Reset で効果と帰還が切れ、
+    Init で起動したときの状態に戻ります。</p>
 
     <h2>アプリを離れても鳴りつづけます</h2>
     <p>そういう仕様です。他のことをしながら鳴らし続けられるよう、背面でも止まりません。
@@ -132,16 +139,20 @@
 
     <h2>カメラが効きません</h2>
     <p>設定 &gt; プライバシーとセキュリティ &gt; カメラ で、Sunnandæg が許可されているか
-    確認してください。カメラは入にしているあいだだけ回り、絵を映すのではなく
-    板の上の点を動かします。</p>
+    確認してください。次に SETTING の Camera のスイッチを確かめてください。
+    カメラはパッドの間の太陽か、パッドのカメラのボタンが入っているあいだだけ回り、
+    絵を映すのではなくパッドの上の点を動かします。</p>
 
     <h2>Micro Sound に素材がありません</h2>
-    <p>まず録ってください。中央の釦を長押しするとマイクから取り込みます。
-    マイクの許可を訞かれた記憶がない場合は、一度アプリを削除して入れ直してください。</p>
+    <p>GRAIN を開いて Source を選んでください。INT（HOLD TO REC を押しているあいだ本体の音を録る）、
+    EXT（RECORD / STOP でマイクから録る）、FILE（LOAD… で音声ファイル）。
+    そのあと Grains のスイッチで粒を入れてください。EXT で録れないときは、
+    設定 &gt; プライバシーとセキュリティ &gt; マイク を確かめてください。</p>
 
-    <h2>控えが消えました</h2>
-    <p>控えは枠を長押ししたときに保存され、端末の中だけに残ります。
-    アプリを削除すると一緒に消えます。</p>
+    <h2>プリセットが消えました</h2>
+    <p>プリセットは SETTING の番号を長押ししたときに保存され、端末の中に残ります。
+    文字の鍵（A〜H）も確かめてください。層ごとに別の番号です。
+    アプリを削除すると一緒に消えるので、SETTING の Export でファイルに控えておけます。</p>
 
     <h2>作った音を書き出せますか</h2>
     <p>いまはできません。Micro Sound のために自分の中へ録ることはできますが、

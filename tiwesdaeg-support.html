@@ -70,7 +70,7 @@
   <h2>Nothing is playing</h2>
   <p>Check the silent switch and the volume first. Both decks start with a triangle wave
   loaded, so there should be sound at launch. If you have recorded over a deck with something
-  near silence, the oscillator is reading silence — record again, or move the window.</p>
+  near silence, the deck is reading silence — record again, or tap CLEAR on that deck to empty it. Also check VOL at the bottom of the screen.</p>
 
   <h2>The microphone records nothing</h2>
   <p>iOS asks for permission the first time. If it was declined, open Settings &rarr; Privacy
@@ -78,25 +78,29 @@
   (a call, a recorder) can also block it.</p>
 
   <h2>How do I save what I have made?</h2>
-  <p>The eight circles down the side are the presets. <strong>Hold</strong> a circle to save,
-  <strong>tap</strong> it to recall. A circle turns orange once something is in it, and the one
-  you are currently on is the brightest. Saved presets survive quitting the app, and each one
-  keeps its own copy of the material, so re-recording later does not disturb it. The bin
-  clears the preset you are on.</p>
+  <p>Use the preset numbers: on iPhone in the top half of the VOICE panel, on iPad and Duo at
+  the top next to the name. <strong>Hold</strong> a number to save, <strong>tap</strong> it to
+  recall. A number with something in it is filled, and the one you are on is the brightest.
+  The letter key changes the bank (A&ndash;H). Saved presets survive quitting the app, and each
+  one keeps its own copy of any recording, so re-recording later does not disturb it. To empty
+  one, tap the trash key (iPhone) or &times; (iPad, Duo), then the number.</p>
 
   <h2>My presets disappeared</h2>
   <p>Presets live in the app's own storage. Deleting the app, or letting iOS offload it,
   removes them. There is no cloud copy — nothing leaves your device.</p>
 
   <h2>Nothing comes out of my audio interface</h2>
-  <p>Open the AUDIO panel and set OUTPUT to the device. Some interfaces need to be connected
-  before the app launches. If it still will not sound, tell me the make and model — that is the
+  <p>The app plays through the output iOS has chosen. To choose the input and output yourself,
+  open GUIDE, set VERSION to 1.3, and open the AUDIO panel (the plug key on the left); set OUTPUT
+  to the device. Some interfaces need to be connected before the app launches. If it still will not sound, tell me the make and model — that is the
   fastest way to get it fixed.</p>
 
   <h2>The camera does nothing</h2>
-  <p>It takes a single still photograph, which becomes the background and is read across as a
-  row of voltages. If permission was declined, turn it on in Settings &rarr; Privacy &amp;
-  Security &rarr; Camera. No photo is ever saved to your library.</p>
+  <p>HAND (top right) uses the front camera to read your hand and move the CONTROL knobs; the
+  picture is not saved. The single still photograph (read across as a row of values) is only in
+  VERSION 1.3 (GUIDE &rarr; VERSION), from the camera key on the left. If permission was
+  declined, turn it on in Settings &rarr; Privacy &amp; Security &rarr; Camera. No photo is ever
+  saved to your library.</p>
 
   <h2>The sound keeps going after I leave the app</h2>
   <p>That is deliberate: it keeps playing while you switch apps or lock the screen. To stop it,
@@ -122,30 +126,33 @@
     </div>
 
     <h2>音が鳴りません</h2>
-    <p>まずマナースイッチと音量。二つの台には最初から三角波が入っているので、
-    起動直後から鳴るはずです。無音に近いものを録った場合は、振動子が無音を読んでいます。
-    録り直すか、窓を動かしてください。</p>
+    <p>まずマナースイッチと音量。二つのデッキには最初から三角波が入っているので、
+    起動直後から鳴るはずです。無音に近いものを録った場合は、そのデッキが無音を読んでいます。
+    録り直すか、そのデッキの CLEAR で空にしてください。画面下の VOL も確かめてください。</p>
 
     <h2>マイクで録れません</h2>
     <p>初回に iOS が許可を聞きます。断った場合は、設定 → プライバシーとセキュリティ
     → マイクで Tīwesdæg を入にしてください。</p>
 
     <h2>作ったものをどう保存しますか</h2>
-    <p>横に並ぶ八つの丸が控えです。<strong>長押しで保存</strong>、<strong>単押しで呼び出し</strong>。
-    入っている丸はオレンジになり、いま呼んでいる一つだけが濃く出ます。控えはアプリを
-    閉じても残り、それぞれが素材の写しを持つので、あとで録り直しても崩れません。
-    ごみ箱で、いまの控えを空にできます。</p>
+    <p>プリセットの数字を使います。iPhone では VOICE の上半分、iPad と Duo では上の名前の横です。
+    <strong>長押しで保存</strong>、<strong>タップで呼び出し</strong>。入っている数字は塗られ、
+    いま呼んでいるものがいちばん濃く出ます。文字のキーでバンク（A〜H）を替えます。
+    プリセットはアプリを閉じても残り、それぞれが録音の写しを持つので、あとで録り直しても崩れません。
+    空にするときは、ごみ箱（iPhone）か ×（iPad・Duo）を押してから数字を押します。</p>
 
-    <h2>控えが消えました</h2>
-    <p>控えは端末内のアプリ専用の場所にあります。アプリを削除するか、iOS が自動で
+    <h2>プリセットが消えました</h2>
+    <p>プリセットは端末内のアプリ専用の場所にあります。アプリを削除するか、iOS が自動で
     退避（オフロード）すると消えます。</p>
 
-    <h2>外の器から音が出ません</h2>
-    <p>AUDIO の卓で OUTPUT をその機器にしてください。先に繋いでからアプリを起動しないと
-    見えない機器もあります。それでも出なければ、機種名を教えてください。</p>
+    <h2>オーディオインターフェースから音が出ません</h2>
+    <p>ふだんは iOS が選んだ出口で鳴ります。自分で選ぶときは、GUIDE で VERSION を 1.3 にし、
+    左のプラグのキーで AUDIO を開いて、OUTPUT をその機器にしてください。先に繋いでからアプリを
+    起動しないと見えない機器もあります。それでも出なければ、機種名を教えてください。</p>
 
     <h2>カメラが効きません</h2>
-    <p>静止画を一枚撮るだけです。その絵が地になり、横に読んで電圧の列になります。
+    <p>HAND（右上）は前のカメラで手を読み、CONTROL のつまみを動かします。映像は保存しません。
+    静止画を一枚撮って横に読む機能は VERSION 1.3（GUIDE → VERSION）だけで、左のカメラのキーから使います。
     許可を断った場合は、設定 → プライバシーとセキュリティ → カメラで入に。
     写真がライブラリに保存されることはありません。</p>
 
@@ -154,7 +161,7 @@
     もしくはアプリを閉じてください。</p>
 
     <h2>作った音を書き出せますか</h2>
-    <p>アプリの中からはできません。iOS の画面収録か、外の器を通して録音機へ。</p>
+    <p>アプリの中からはできません。iOS の画面収録か、オーディオインターフェースを通して録音機へ。</p>
 
     <h2>プライバシー</h2>
     <p>何も集めず、どこへも送りません。全文は
